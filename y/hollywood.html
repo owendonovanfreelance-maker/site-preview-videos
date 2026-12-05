@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hollywood Pools | Weekly pool service in Phoenix</title>
+<meta name="description" content="Weekly pool service and repairs in Phoenix. Honest about parts and prices. 5.0 from 35 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=DM+Serif+Display:ital@0;1&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d0a0b;--red:#8e1a1f;--velvet:#5c0f14;--bulb:#ffd36b;--cream:#fbf3e4;--ink:#1a1213;--muted:#7a6a66}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Libre Franklin',sans-serif;font-size:18px;line-height:1.6;background:var(--cream);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.m{font-family:'Oswald',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.02em;line-height:.95}
+.s{font-family:'DM Serif Display',serif;font-weight:400}
+:focus-visible{outline:3px solid var(--bulb);outline-offset:3px}
+.btn{display:inline-block;padding:15px 26px;font:600 16px 'Libre Franklin';text-decoration:none;border-radius:3px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.b{background:var(--bulb);color:var(--ink)}.btn.o{border:2px solid currentColor}.btn.red{background:var(--red);color:#fff}
+
+.hero{position:relative;min-height:100svh;background:var(--night);color:#fff;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:110px 20px 0}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 70%;filter:brightness(.62) saturate(1.1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,10,11,.85) 0%,rgba(13,10,11,.2) 45%,rgba(13,10,11,.5) 100%)}
+.top{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font:700 22px 'Oswald';text-transform:uppercase;letter-spacing:.06em}
+.top a{text-decoration:none;font-weight:600}
+.marq{position:relative;z-index:2;width:min(1040px,100%);margin-bottom:auto;margin-top:2vh}
+.frame{position:relative;background:linear-gradient(#a71f26,#6d1217);padding:28px;border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.2)}
+.bulbs{position:absolute;inset:8px;pointer-events:none}
+.bulbs i{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#5b3b17;box-shadow:inset 0 -2px 3px rgba(0,0,0,.4)}
+.bulbs i.on{background:radial-gradient(circle at 40% 35%,#fffbe8,#ffd36b 45%,#e9a524);box-shadow:0 0 12px 4px rgba(255,211,107,.75),0 0 30px 6px rgba(255,190,80,.35)}
+.panel{background:linear-gradient(#fffdf6,#f3ead6);border-radius:2px;padding:clamp(18px,3vw,34px) clamp(16px,3vw,40px);text-align:center;color:#111;box-shadow:inset 0 0 40px rgba(255,220,150,.6)}
+.panel .now{font:600 clamp(14px,1.3vw,18px) 'Oswald';letter-spacing:.3em;color:var(--red)}
+.panel h1{font-size:clamp(46px,7.6vw,118px);margin:10px 0 4px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 .35em}
+.panel h1 span{display:inline-flex}
+.panel h1 b{display:inline-block;font-weight:700;padding:0 .02em;border-bottom:3px solid rgba(0,0,0,.06);transform:translateY(-30px);opacity:0;transition:transform .5s cubic-bezier(.3,1.5,.5,1),opacity .3s}
+.panel.go h1 b{transform:none;opacity:1}
+.panel .sub{font:500 clamp(14px,1.4vw,19px) 'Oswald';letter-spacing:.18em;color:#333}
+.hfoot{position:relative;z-index:2;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding:30px clamp(0px,3vw,44px) clamp(24px,5vh,48px)}
+.hfoot p{max-width:40ch;color:#e9dcd6}
+.hfoot .row{display:flex;gap:12px;flex-wrap:wrap}
+
+.critics{background:var(--night);color:var(--cream);padding:clamp(90px,11vw,150px) clamp(20px,6vw,90px)}
+.critics h2{font-size:clamp(40px,4.6vw,72px);color:var(--bulb);margin-bottom:50px}
+.cq{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(30px,5vw,80px);align-items:start}
+.cq .main{font-size:clamp(34px,4vw,64px);line-height:1.1}
+.cq .main small{display:block;font:500 15px 'Libre Franklin';color:#bfa9a3;margin-top:20px}
+.stars{color:var(--bulb);letter-spacing:6px;font-size:22px;margin-bottom:18px}
+.cq .side>div{border-top:1px solid rgba(251,243,228,.2);padding:22px 0}
+.cq .side b{display:block;font:600 52px 'Oswald';color:var(--bulb);line-height:1}
+.cq .side span{color:#d8c7c1}
+
+.plot{padding:clamp(90px,11vw,150px) clamp(20px,6vw,90px)}
+.plot h2{font-size:clamp(50px,6vw,100px);max-width:14ch;margin-bottom:50px}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:3px solid var(--ink)}
+.acts article{padding:26px 26px 30px 0;border-right:1px solid #e0d3c0;margin-right:26px}
+.acts article:last-child{border-right:0}
+.acts .m{font-size:18px;color:var(--red);letter-spacing:.2em}
+.acts h3{font-size:clamp(26px,2.4vw,36px);margin:12px 0}
+.acts p{color:#4d3f3c}
+
+.parts{display:grid;grid-template-columns:1fr 1.2fr;background:var(--velvet);color:var(--cream)}
+.parts .t{padding:clamp(80px,9vw,130px) clamp(20px,6vw,90px)}
+.parts h2{font-size:clamp(46px,5.4vw,88px)}
+.parts p{margin-top:22px;max-width:42ch;color:#e8d3cc}
+.parts blockquote{margin-top:30px;font-size:clamp(22px,1.9vw,28px);line-height:1.35;border-left:3px solid var(--bulb);padding-left:18px}
+.parts blockquote cite{display:block;font:400 14px 'Libre Franklin';color:#cfb3ac;margin-top:10px;font-style:normal}
+.film{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;background:#000}
+.film img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+
+.end{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;place-items:center}
+.ticket{display:grid;grid-template-columns:1fr auto;max-width:880px;width:100%;background:var(--bulb);color:var(--ink);border-radius:14px;position:relative;filter:drop-shadow(0 30px 40px rgba(90,20,20,.25))}
+.ticket .l{padding:clamp(28px,4vw,52px)}
+.ticket .lbl{font-size:16px;letter-spacing:.3em;color:var(--red)}
+.ticket h2{font-size:clamp(44px,5.6vw,86px);margin:10px 0 14px}
+.ticket p{max-width:40ch}
+.ticket .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.ticket .stub{width:92px;border-right:3px dashed rgba(26,18,19,.35);padding:30px 0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;writing-mode:vertical-rl;transform:rotate(180deg);font:600 18px 'Oswald';letter-spacing:.25em;text-transform:uppercase}
+.ticket:before,.ticket:after{content:"";position:absolute;right:92px;width:34px;height:34px;border-radius:50%;background:var(--cream);transform:translateX(50%)}
+.ticket:before{top:-17px}.ticket:after{bottom:-17px}
+footer{background:var(--night);color:#a8928c;font-size:14px;padding:22px clamp(20px,6vw,90px)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:860px){.cq,.parts{grid-template-columns:1fr}.acts{grid-template-columns:1fr}.acts article{border-right:0;border-bottom:1px solid #e0d3c0;margin:0}.ticket{grid-template-columns:1fr}.ticket .stub{display:none}.ticket:before,.ticket:after{display:none}.bulbs i{width:8px;height:8px;margin:-4px 0 0 -4px}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}.panel h1 b{transform:none;opacity:1}}
+</style></head><body>
+<header class="hero">
+  <div class="bg" id="hbg"></div>
+  <div class="top"><b>Hollywood Pools</b><a href="tel:+16027337304">(602) 733-7304</a></div>
+  <div class="marq"><div class="frame"><div class="bulbs" id="bulbs" aria-hidden="true"></div>
+    <div class="panel" id="panel"><div class="now">Now showing in Phoenix</div><h1 class="m" id="h1">Seven years. Zero algae.</h1><div class="sub">Weekly pool service · Rated 5.0 by 35 homeowners</div></div></div></div>
+  <div class="hfoot"><p>Weekly cleaning, chemistry and repairs from Steve and the Hollywood Pools crew. Honest about every part and price.</p>
+    <div class="row"><a class="btn b" href="#tickets">Book weekly service</a><a class="btn o" href="tel:+16027337304">Call Steve</a></div></div>
+</header>
+
+<section class="critics">
+  <h2 class="m fade">The reviews are in</h2>
+  <div class="cq">
+    <div class="main s fade"><div class="stars">★★★★★</div>“The best we've ever experienced in over 45 years of having a swimming pool.”<small>A Phoenix homeowner, on Google</small></div>
+    <div class="side">
+      <div class="fade"><b>7 years</b><span>“My pool is always clean, we have no issues whatsoever.”</span></div>
+      <div class="fade"><b>45 years</b><span>of owning a pool, and this is the best weekly service they've had.</span></div>
+      <div class="fade"><b>35 / 35</b><span>five-star reviews on Google.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="plot">
+  <h2 class="m fade">A pool story in three acts</h2>
+  <div class="acts">
+    <article class="fade"><div class="m">Act one</div><h3 class="s">The murky pool</h3><p>The old service wasn't doing the job. The water turned cloudy, then green, and nobody could say why.</p></article>
+    <article class="fade"><div class="m">Act two</div><h3 class="s">Steve shows up</h3><p>He tests the water, fixes the chemistry, cleans what was skipped and tells you exactly what's going on.</p></article>
+    <article class="fade"><div class="m">Act three</div><h3 class="s">Crystal clear, every week</h3><p>“He took my pool from murky to clear after a former service wasn't doing the job.”</p></article>
+  </div>
+</section>
+
+<section class="parts">
+  <div class="t"><h2 class="m fade">No surprise parts. No mystery bills.</h2>
+    <p class="fade">When a pump, filter or valve needs replacing, you see it, you hear what it costs and you decide. That's it.</p>
+    <blockquote class="s fade">“Over the years, I've encountered dishonest pool services regarding replacement parts and costs. However, Steve at Hollywood Pools is an exception.”<cite>Google review</cite></blockquote></div>
+  <div class="film" aria-label="Equipment work"><img data-src="IMG/2.jpg" alt="Pool pump and filter equipment" loading="lazy"><img data-src="IMG/3.jpg" alt="New pool plumbing and valves" loading="lazy"><img data-src="IMG/6.jpg" alt="Clean pool in a Phoenix backyard" loading="lazy"><img data-src="IMG/5.jpg" alt="Pool filter installation" loading="lazy"></div>
+</section>
+
+<section class="end" id="tickets">
+  <div class="ticket fade"><div class="l"><div class="m lbl">Admit one pool</div><h2 class="m">Weekly service, starring your backyard.</h2><p>Call or text Steve for a price. Most new customers are on the route within the week.</p>
+    <div class="row"><a class="btn red" href="tel:+16027337304">Call (602) 733-7304</a><a class="btn o" href="sms:+16027337304?&body=Hi%20Steve%2C%20I%27d%20like%20a%20price%20for%20weekly%20pool%20service.">Text Steve</a></div></div>
+    <div class="stub" aria-hidden="true">Hollywood Pools · Phoenix</div></div>
+</section>
+<footer>Hollywood Pools, Phoenix AZ</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/hollywood-pools':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/hollywood-pools';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+document.getElementById('hbg').style.backgroundImage=`url(${IMG}/0.jpg)`;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// marquee letters drop in
+const h=document.getElementById('h1');h.innerHTML=h.textContent.split(' ').map(w=>`<span>${[...w].map(c=>`<b>${c}</b>`).join('')}</span>`).join(' ');
+const panel=document.getElementById('panel');[...h.querySelectorAll('b')].forEach((b,i)=>b.style.transitionDelay=(i*55)+'ms');setTimeout(()=>panel.classList.add('go'),250);
+// chasing bulbs around the frame
+const bl=document.getElementById('bulbs');let B=[];
+function bulbs(){bl.innerHTML='';const r=bl.getBoundingClientRect(),gap=innerWidth<860?18:26,w=r.width,hh=r.height,per=2*(w+hh),n=Math.floor(per/gap);B=[];
+  for(let i=0;i<n;i++){let d=i*per/n,x,y;if(d<w){x=d;y=0}else if(d<w+hh){x=w;y=d-w}else if(d<2*w+hh){x=w-(d-w-hh);y=hh}else{x=0;y=hh-(d-2*w-hh)}const e=document.createElement('i');e.style.left=x+'px';e.style.top=y+'px';bl.appendChild(e);B.push(e)}}
+bulbs();addEventListener('resize',bulbs);const T0=performance.now();
+(function f(){const t=(performance.now()-T0)/1000;const k=Math.floor(t*8);B.forEach((e,i)=>e.classList.toggle('on',reduce?true:(i+k)%3!==0));requestAnimationFrame(f)})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script></body></html>
