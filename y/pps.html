@@ -124,8 +124,8 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
  const total=()=>{const s=mg.getImageData(0,0,W,H).data;let k=0,n=0;for(let i=3;i<s.length;i+=4*97){n++;if(s[i]>40)k++}return 1-k/n};
  function wipe(x,y,r){mg.save();mg.globalCompositeOperation='destination-out';const gr=mg.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,'rgba(0,0,0,.9)');gr.addColorStop(1,'rgba(0,0,0,0)');mg.fillStyle=gr;mg.beginPath();mg.arc(x,y,r,0,7);mg.fill();mg.restore();
   leaves.forEach(l=>{if(Math.hypot(l.x-x,l.y-y)<r*.8)l.gone=true})}
- let px=null,py=null,user=false,done=false,lastCheck=0;
- hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)*d,y=(e.clientY-r.top)*d;net.style.transform=`translate(${e.clientX-r.left}px,${e.clientY-r.top}px)`;user=true;
+ let px=null,py=null,user=false,done=false,lastCheck=0,dist=0;
+ hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)*d,y=(e.clientY-r.top)*d;if(px!==null)dist+=Math.hypot(x-px,y-py);if(dist<150*d){px=x;py=y;return}net.style.transform=`translate(${e.clientX-r.left}px,${e.clientY-r.top}px)`;user=true;
   if(px!==null){const n=Math.ceil(Math.hypot(x-px,y-py)/(20*d));for(let k=1;k<=n;k++)wipe(px+(x-px)*k/n,py+(y-py)*k/n,80*d)}px=x;py=y});
  hero.addEventListener('pointerleave',()=>{px=py=null});
  const T0=performance.now();
