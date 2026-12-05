@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ripple Pool Service | Phoenix pool and spa service</title>
+<meta name="description" content="Pool and spa service in Phoenix, trusted by families for decades. 4.8 from 45 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f5efe4;--pool:#0d4d63;--pool2:#0a3a4b;--glow:#bfeef3;--ink:#13262e;--muted:#5d6e73;--terra:#d9774a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hanken Grotesk',sans-serif;font-size:18px;line-height:1.6;background:var(--sand);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.s{font-family:'Literata',serif;font-weight:400;letter-spacing:-.02em;line-height:1}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.btn{display:inline-block;padding:15px 24px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.t{background:var(--terra);color:#fff}.btn.o{border:1.5px solid currentColor}.btn.w{background:#fff;color:var(--pool)}
+
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;color:#fff;background:var(--pool2)}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(.78) saturate(1.05)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(circle at 30% 60%,rgba(10,58,75,.15),rgba(10,58,75,.65))}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2}
+.top{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font-family:'Literata';font-weight:600;font-size:23px}
+.top a{text-decoration:none;font-weight:600}
+.hc{position:absolute;z-index:3;left:clamp(20px,5vw,64px);bottom:clamp(30px,7vh,70px);max-width:680px}
+.hc h1{font-size:clamp(58px,8.4vw,146px)}
+.hc h1 i{font-style:italic;color:var(--glow)}
+.hc p{margin:22px 0 26px;max-width:40ch;font-size:19px}
+.hc .row{display:flex;gap:12px;flex-wrap:wrap}
+.yr{position:absolute;z-index:3;right:clamp(20px,5vw,64px);bottom:clamp(30px,7vh,70px);text-align:right}
+.yr b{display:block;font-family:'Literata';font-weight:400;font-size:clamp(80px,10vw,160px);line-height:.85}
+.yr span{font-size:15px;opacity:.85}
+
+.gen{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.gen h2{font-size:clamp(44px,5.4vw,90px);max-width:15ch}
+.gen>p{margin:18px 0 56px;color:var(--muted);max-width:46ch}
+.tree{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(16px,3vw,40px);align-items:center}
+.tree figure{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(13,77,99,.5)}
+.tree img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tree figcaption{padding:30px 28px}.tree .big{display:block;font-style:normal;font-size:clamp(70px,8vw,120px);color:var(--pool);margin-bottom:14px}
+.tree figcaption b{display:block;font-family:'Literata';font-size:26px;font-weight:600}
+.tree figcaption span{color:var(--muted);font-size:15px}
+.tree .ar{font-family:'Literata';font-size:46px;color:var(--terra)}
+.gen blockquote{margin-top:46px;font-family:'Literata';font-size:clamp(22px,2.2vw,32px);line-height:1.35;max-width:38ch}
+.gen cite{display:block;font:400 14px 'Hanken Grotesk';color:var(--muted);margin-top:10px;font-style:normal}
+
+.nobs{background:var(--pool);color:#fff;padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.nobs h2{font-size:clamp(46px,5.6vw,92px);max-width:13ch}
+.nobs>p{margin:18px 0 50px;max-width:46ch;color:#bfdbe2}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,60px)}
+.cols h3{font-family:'Literata';font-weight:600;font-size:28px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.3);margin-bottom:8px}
+.cols ul{list-style:none}
+.cols li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);display:flex;gap:12px}
+.cols li:before{content:"✓";color:var(--glow);font-weight:700}
+.cols .no li:before{content:"✕";color:#f2a184}
+.cols .no li{color:#a9c6ce;text-decoration:line-through;text-decoration-color:rgba(242,161,132,.7)}
+.nobs blockquote{margin-top:50px;font-family:'Literata';font-size:clamp(22px,2vw,30px);max-width:40ch;line-height:1.35}
+.nobs cite{display:block;font:400 14px 'Hanken Grotesk';color:#9cc0ca;margin-top:10px;font-style:normal}
+.nobs small{display:block;margin-top:24px;color:#9cc0ca;font-size:14px}
+
+.work{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.work .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.work h2{font-size:clamp(44px,5.4vw,88px)}
+.work .sc{text-align:right}.work .sc b{display:block;font-family:'Literata';font-weight:400;font-size:clamp(70px,8vw,120px);line-height:.85;color:var(--pool)}
+.work .sc span{color:var(--muted);font-size:15px}
+.wg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.wg img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.wg img:nth-child(2){transform:translateY(40px)}
+.work blockquote{margin-top:80px;font-family:'Literata';font-size:clamp(24px,2.4vw,36px);max-width:34ch}
+.work cite{display:block;font:400 14px 'Hanken Grotesk';color:var(--muted);margin-top:8px;font-style:normal}
+
+.end{background:var(--pool2);color:#fff;padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);position:relative;overflow:hidden}
+.end:before,.end:after{content:"";position:absolute;right:-10vw;top:50%;width:60vw;height:60vw;border-radius:50%;border:1px solid rgba(191,238,243,.18);transform:translateY(-50%)}
+.end:after{width:40vw;height:40vw;right:0}
+.end h2{font-size:clamp(54px,7.6vw,128px);max-width:12ch;position:relative}
+.end p{margin:22px 0 30px;max-width:42ch;color:#bfdbe2;position:relative}
+.end .row{display:flex;gap:12px;flex-wrap:wrap;position:relative}
+footer{background:var(--pool2);color:#8fb2bc;font-size:14px;padding:22px clamp(20px,6vw,90px);border-top:1px solid rgba(255,255,255,.08)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:900px){.yr{display:none}.tree{grid-template-columns:1fr}.tree .ar{transform:rotate(90deg);justify-self:center}.cols{grid-template-columns:1fr}.wg{grid-template-columns:1fr 1fr}.wg img:nth-child(2){transform:none}.work .sc{text-align:left}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}}
+</style></head><body>
+<header class="hero" id="hero">
+  <div class="bg" id="hbg"></div><canvas id="rip" aria-hidden="true"></canvas>
+  <div class="top"><b>Ripple Pool Service</b><a href="tel:+16025695908">(602) 569-5908</a></div>
+  <div class="hc"><h1 class="s">Forty years <i>with one family.</i></h1>
+    <p>Pool and spa service across Phoenix and Paradise Valley. Some of our customers have been with us for decades, and now their children are too.</p>
+    <div class="row"><a class="btn t" href="#call">Get a service quote</a><a class="btn o" href="tel:+16025695908">Call Rod</a></div></div>
+  <div class="yr" aria-hidden="true"><b id="yr">1</b><span id="ys">year of service</span></div>
+</header>
+
+<section class="gen">
+  <h2 class="s fade">The parents hired us. Now the kids have too.</h2>
+  <p class="fade">One family's parents have had Ripple look after their pool for more than twenty years. When they bought their own place in Paradise Valley, they called the same team.</p>
+  <div class="tree">
+    <figure class="fade"><figcaption><em class="s big">20+</em><b>Their parents' pool</b><span>Looked after by Ripple for over twenty years</span></figcaption></figure>
+    <div class="ar fade" aria-hidden="true">→</div>
+    <figure class="fade"><figcaption><em class="s big">New</em><b>Their own pool</b><span>Paradise Valley, the same team</span></figcaption></figure>
+  </div>
+  <blockquote class="fade">“These folks have been servicing my parents' pool for over 20 years. We recently brought them on board for our own property in Paradise Valley.”<cite>Google review</cite></blockquote>
+</section>
+
+<section class="nobs">
+  <h2 class="s fade">The no-nonsense overview.</h2>
+  <p class="fade">Before we take on a pool, Rod walks you through it: what it needs, and what you can skip.</p>
+  <div class="cols fade"><div><h3>What you need</h3><ul><li>Weekly cleaning and balanced water</li><li>Filter and equipment care</li><li>Spa kept in top shape</li></ul></div>
+    <div class="no"><h3>What you don't</h3><ul><li>Upsells you'll never use</li><li>Parts replaced &ldquo;just in case&rdquo;</li><li>Mystery charges</li></ul></div></div>
+  <blockquote class="fade">“Rod and his team gave us the no-BS overview of what we needed and didn't need.”<cite>Google review</cite></blockquote>
+  <small class="fade">“They always seem to be looking out for our interest in finding the lowest cost, most efficient ways to keep the pool and spa in top shape.”</small>
+</section>
+
+<section class="work">
+  <div class="hd"><h2 class="s fade">Pools we look after</h2><div class="sc fade"><b>4.8</b><span>from 45 Google reviews</span></div></div>
+  <div class="wg"><img class="fade" data-src="IMG/3.jpg" alt="Clear pool with dark plaster" loading="lazy"><img class="fade" data-src="IMG/4.jpg" alt="Pool with blue water and stone coping" loading="lazy"><img class="fade" data-src="IMG/5.jpg" alt="Long pool with clean steps" loading="lazy"></div>
+  <blockquote class="fade">“Ripple Pool Service has taken care of our pool for 40 years. Quite simply, they are the best!”<cite>Google review</cite></blockquote>
+</section>
+
+<section class="end" id="call">
+  <h2 class="s fade">Start your own forty years.</h2>
+  <p class="fade">Weekly pool and spa service from a team families stay with for decades. Call or text Rod for a quote.</p>
+  <div class="row fade"><a class="btn w" href="tel:+16025695908">Call (602) 569-5908</a><a class="btn o" href="sms:+16025695908?&body=Hi%20Rod%2C%20I%27d%20like%20a%20pool%20service%20quote.">Text Rod</a></div>
+</section>
+<footer>Ripple Pool Service, Phoenix AZ</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/ripple-pool-service':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/ripple-pool-service';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+document.getElementById('hbg').style.backgroundImage=`url(${IMG}/0.jpg)`;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+(()=>{const hero=document.getElementById('hero'),cv=document.getElementById('rip'),g=cv.getContext('2d'),yr=document.getElementById('yr'),ys=document.getElementById('ys');let W,H,d;
+ const size=()=>{d=Math.min(2,devicePixelRatio);W=cv.width=cv.clientWidth*d;H=cv.height=cv.clientHeight*d};size();addEventListener('resize',size);
+ const R=[];let year=0,next=0,cx=.68,cy=.5;const T0=performance.now();
+ hero.addEventListener('pointerdown',e=>{if(e.target.closest('a'))return;const r=cv.getBoundingClientRect();R.push({x:(e.clientX-r.left)*d,y:(e.clientY-r.top)*d,t:performance.now(),lab:''})});
+ const marks={1:'Year 1',10:'Year 10',20:'Year 20',30:'Year 30',40:'Year 40'};
+ (function f(now){requestAnimationFrame(f);const t=(now-T0)/1000;
+  if(!reduce&&t>next&&year<40){year=Math.min(40,year+(year<3?1:year<20?3:4));next=t+.55;R.push({x:W*cx,y:H*cy,t:now,lab:marks[year]||''});yr.textContent=year;ys.textContent=year===1?'year of service':'years of service'}
+  if(reduce){yr.textContent=40;ys.textContent='years of service'}
+  if(year>=40&&t>next+2.5&&!reduce){year=0;next=t+.6}
+  g.clearRect(0,0,W,H);
+  for(let i=R.length-1;i>=0;i--){const r=R[i],a=(now-r.t)/1000,rad=a*170*d,al=Math.max(0,1-a/5.5);if(al<=0){R.splice(i,1);continue}
+   g.strokeStyle=`rgba(225,250,252,${al*.55})`;g.lineWidth=2.2*d;g.beginPath();g.arc(r.x,r.y,rad,0,7);g.stroke();
+   g.strokeStyle=`rgba(225,250,252,${al*.2})`;g.lineWidth=7*d;g.beginPath();g.arc(r.x,r.y,rad+5*d,0,7);g.stroke();
+   if(r.lab){g.fillStyle=`rgba(255,255,255,${al*.9})`;g.font=`600 ${14*d}px "Hanken Grotesk"`;g.textAlign='center';g.fillText(r.lab,r.x,r.y-rad-8*d)}}
+ })(T0);})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script></body></html>
