@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Standard Pools | Pool builds and remodels in Phoenix</title>
+<meta name="description" content="Pool builds and remodels in Phoenix: on time, on budget, exactly as agreed. 5.0 from 18 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cobalt:#0e3a8a;--sand:#e9dcc6;--white:#fafaf7;--ink:#101828;--muted:#5f6677;--tick:#1db954}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Albert Sans',sans-serif;font-size:18px;line-height:1.55;background:var(--white);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.d{font-family:"Syne",sans-serif;font-weight:700;letter-spacing:-.035em;line-height:.98}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.c{background:var(--cobalt);color:#fff}.btn.o{border:1.5px solid currentColor}.btn.w{background:#fff;color:var(--cobalt)}
+
+.hero{position:relative;height:100svh;min-height:660px;color:#fff;overflow:hidden;background:#000}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,24,40,.6),rgba(16,24,40,.05) 40%,rgba(16,24,40,.6))}
+.top{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font-family:'Syne';font-weight:800;font-size:22px;letter-spacing:-.02em}
+.top a{text-decoration:none;font-weight:600}
+.hc{position:absolute;z-index:3;left:clamp(20px,5vw,64px);bottom:clamp(30px,7vh,70px);max-width:720px}
+.hc h1{font-size:clamp(40px,5.4vw,92px);max-width:13ch}
+.hc p{margin:20px 0 26px;max-width:40ch;font-size:19px}
+.hc .row{display:flex;gap:12px;flex-wrap:wrap}
+.spec{position:absolute;z-index:3;right:clamp(20px,4vw,56px);top:clamp(90px,14vh,140px);width:min(340px,86vw);background:rgba(250,250,247,.94);color:var(--ink);border-radius:18px;padding:20px 22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.spec .h{font:700 14px 'Syne';letter-spacing:.02em;color:var(--muted);margin-bottom:6px}
+.spec li{list-style:none;display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid #e6e3da;font-weight:600;font-size:17px}
+.spec li:first-child{border-top:0}
+.spec li i{flex:0 0 26px;height:26px;border-radius:50%;border:2px solid #d3d0c6;display:grid;place-items:center;transition:all .35s cubic-bezier(.3,1.6,.5,1)}
+.spec li i svg{width:14px;height:14px;stroke:#fff;stroke-width:3;fill:none;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .35s .15s}
+.spec li.on i{background:var(--tick);border-color:var(--tick);transform:scale(1.08)}
+.spec li.on i svg{stroke-dashoffset:0}
+.spec .f{font-size:13px;color:var(--muted);margin-top:8px}
+
+.four{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.four h2{font-size:clamp(44px,5.4vw,88px);max-width:16ch}
+.four>p{margin:18px 0 50px;color:var(--muted);max-width:46ch}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{border-radius:18px;padding:22px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;background:#eeece6;color:#9a9db0;transition:all .6s}
+.card b{font-family:'Syne';font-size:64px;line-height:1;font-weight:800}
+.card span{font-size:15px}
+.card.me{background:var(--cobalt);color:#fff;transform:translateY(-14px);box-shadow:0 30px 60px -30px rgba(14,58,138,.7)}
+.card.me span{font-weight:600}
+.four blockquote{margin-top:46px;font-size:clamp(22px,2vw,30px);max-width:44ch;line-height:1.35}
+.four cite{display:block;font-size:14px;color:var(--muted);margin-top:10px;font-style:normal}
+
+.ring{background:var(--cobalt);color:#fff;padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;grid-template-columns:auto 1fr;gap:clamp(40px,7vw,120px);align-items:center}
+.ph{position:relative;width:min(280px,60vw);aspect-ratio:1;display:grid;place-items:center}
+.ph span{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(255,255,255,.5);animation:rp 2.4s infinite}
+.ph span:nth-child(2){animation-delay:.8s}.ph span:nth-child(3){animation-delay:1.6s}
+@keyframes rp{from{transform:scale(.4);opacity:1}to{transform:scale(1.05);opacity:0}}
+.ph b{width:42%;aspect-ratio:1;border-radius:50%;background:#fff;color:var(--cobalt);display:grid;place-items:center;font:800 20px 'Syne';text-align:center;line-height:1.05}
+.ring h2{font-size:clamp(44px,5.4vw,88px)}
+.ring blockquote{margin-top:24px;font-size:clamp(21px,1.9vw,28px);max-width:40ch}
+.ring cite{display:block;font-size:14px;color:#b7c6e6;margin-top:10px;font-style:normal}
+
+.remod{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.remod .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.remod h2{font-size:clamp(44px,5.4vw,88px)}
+.remod .sc{font:800 clamp(70px,8vw,120px)/.85 'Syne';color:var(--cobalt);text-align:right}
+.remod .sc small{display:block;font:500 15px 'Albert Sans';color:var(--muted);margin-top:8px}
+.rg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.rg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.rg img:nth-child(2){margin-top:50px}
+.remod blockquote{margin-top:40px;font-size:clamp(24px,2.4vw,36px);font-family:'Syne';font-weight:700;letter-spacing:-.02em}
+.remod cite{display:block;font:400 14px 'Albert Sans';color:var(--muted);margin-top:8px;font-style:normal}
+
+.end{background:var(--sand);padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.end h2{font-size:clamp(54px,7.6vw,128px);max-width:13ch}
+.end p{margin:22px 0 30px;max-width:42ch;color:#4d4a45}
+.end .row{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--ink);color:#9aa0b0;font-size:14px;padding:22px clamp(20px,6vw,90px)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:900px){.spec{position:relative;right:auto;top:auto;margin:90px 20px 0;width:auto}.hc{position:relative;left:auto;bottom:auto;padding:30px 20px}.hero{height:auto;min-height:100svh}.cards{grid-template-columns:1fr 1fr}.ring{grid-template-columns:1fr}.rg{grid-template-columns:1fr 1fr}.rg img:nth-child(2){margin-top:0}.remod .sc{text-align:left}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}.ph span{animation:none}}
+</style></head><body>
+<header class="hero">
+  <div class="bg" id="hbg"></div>
+  <div class="top"><b>Standard Pools</b><a href="tel:+16025337807">(602) 533-7807</a></div>
+  <aside class="spec" id="spec" aria-label="What customers say we deliver"><div class="h">The Standard, per our customers</div><ul>
+    <li><i><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg></i>On time</li>
+    <li><i><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg></i>On budget</li>
+    <li><i><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg></i>Exactly as agreed</li>
+    <li><i><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg></i>Phone answered, first ring</li></ul>
+    <div class="f">From our Google reviews, 5.0 from 18.</div></aside>
+  <div class="hc"><h1 class="d">Four pools built. This one's the best.</h1>
+    <p>Pool builds and remodels across Phoenix, built to the standard our customers hold every other builder to.</p>
+    <div class="row"><a class="btn w" href="#call">Get a free pool quote</a><a class="btn o" href="#work">See the pools</a></div></div>
+</header>
+
+<section class="four">
+  <h2 class="d fade">Four pools. Three states. One clear winner.</h2>
+  <p class="fade">One of our customers has had a pool built in three different states. They know what good looks like.</p>
+  <div class="cards" id="cards"><div class="card"><b>1</b><span>A previous builder</span></div><div class="card"><b>2</b><span>A previous builder</span></div><div class="card"><b>3</b><span>A previous builder</span></div><div class="card" id="me"><b>4</b><span>Standard Pools, Phoenix</span></div></div>
+  <blockquote class="fade">“I've had four pools built across three states, but the difference in quality and professionalism here was immediately apparent.”<cite>Google review, 5 stars</cite></blockquote>
+</section>
+
+<section class="ring">
+  <div class="ph" aria-hidden="true"><span></span><span></span><span></span><b>First<br>ring</b></div>
+  <div><h2 class="d fade">Years later, Ian still picks up.</h2>
+    <blockquote class="fade">“I've had two questions since the install. Both times Ian picked up the phone first ring. That alone is worth its weight in gold!”<cite>Google review</cite></blockquote></div>
+</section>
+
+<section class="remod" id="work">
+  <div class="hd"><h2 class="d fade">Builds and remodels</h2><div class="sc fade">5.0<small>from 18 Google reviews</small></div></div>
+  <div class="rg"><img class="fade" data-src="IMG/5.jpg" alt="Pool with desert mountain views" loading="lazy"><img class="fade" data-src="IMG/3.jpg" alt="Remodeled pool with new tile and spa" loading="lazy"><img class="fade" data-src="IMG/1.jpg" alt="Pool and spa at sunset" loading="lazy"></div>
+  <blockquote class="fade">“Our remodeled pool looks better than new.”<cite>Google review</cite></blockquote>
+</section>
+
+<section class="end" id="call">
+  <h2 class="d fade">Hold us to the standard.</h2>
+  <p class="fade">On time, on budget and exactly as agreed. Call for a free quote on a new pool or a remodel.</p>
+  <div class="row fade"><a class="btn c" href="tel:+16025337807">Call (602) 533-7807</a><a class="btn o" href="sms:+16025337807?&body=Hi%20Standard%20Pools%2C%20I%27d%20like%20a%20quote.">Text us</a></div>
+</section>
+<footer>Standard Pools, Phoenix AZ</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/standard-pools':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/standard-pools';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+document.getElementById('hbg').style.backgroundImage=`url(${IMG}/6.jpg)`;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+[...document.querySelectorAll('.spec li')].forEach((li,i)=>setTimeout(()=>li.classList.add('on'),reduce?0:900+i*650));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.id==='cards')setTimeout(()=>document.getElementById('me').classList.add('me'),500);io.unobserve(e.target)}}),{threshold:.3});
+document.querySelectorAll('.fade,#cards').forEach(el=>io.observe(el));
+</script></body></html>
