@@ -156,7 +156,7 @@ function live(img){
   void main(){vec2 u=v;float s=ar/ir;vec2 sc=s>1.?vec2(1.,1./s):vec2(s,1.);u=(u-.5)*sc/(1.04+.03*sin(t*.15))+.5;
   vec2 d=v-m;d.x*=ar;float r=length(d);float rp=sin(r*38.-t*5.)*exp(-r*5.)*.014*h;
   u+=normalize(d+1e-4)*rp;u.y+=sin(u.x*9.+t*.8)*.0025;u.x+=cos(u.y*7.+t*.6)*.0025;
-  float k=min(length(vel)*.012,.006)+.0006*h;vec3 c=vec3(texture2D(T,u+vec2(k,0)).r,texture2D(T,u).g,texture2D(T,u-vec2(k,0)).b);
+  float k=min(length(vel)*.006,.0025)+.0004*h;vec3 c=vec3(texture2D(T,u+vec2(k,0)).r,texture2D(T,u).g,texture2D(T,u-vec2(k,0)).b);
   float vg=smoothstep(1.25,.3,length(v-.5));c*=mix(.82,1.,vg);c+=rp*2.;gl_FragColor=vec4(c,1.);}`;
   const sh=(ty,s)=>{const o=gl.createShader(ty);gl.shaderSource(o,s);gl.compileShader(o);return o};
   const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);gl.useProgram(pr);
