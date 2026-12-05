@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phoenix Pool Solutions | Green pool cleanups and pool service in Phoenix</title>
+<meta name="description" content="Green pool rescues, repairs and weekly service in Phoenix. Called Monday, fixed Tuesday. 5.0 from 25 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0b2e2a;--aqua:#24c0c7;--sun:#ffd166;--swamp:#4b5a22;--paper:#f3fbfa;--ink:#0d2421;--muted:#5a706c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Lexend',sans-serif;font-size:18px;line-height:1.55;background:var(--paper);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.d{font-weight:800;letter-spacing:-.045em;line-height:.92}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn{display:inline-block;padding:15px 24px;border-radius:12px;font-weight:600;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.s{background:var(--sun);color:var(--deep)}.btn.a{background:var(--aqua);color:var(--deep)}.btn.o{border:2px solid currentColor}
+
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;color:#fff;background:var(--deep);cursor:none;touch-action:pan-y}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(11,46,42,.55),rgba(11,46,42,0) 35%,rgba(11,46,42,0) 60%,rgba(11,46,42,.6))}
+.net{position:absolute;z-index:3;left:0;top:0;width:120px;height:120px;margin:-60px 0 0 -60px;border:3px solid #fff;border-radius:50%;pointer-events:none;background:repeating-linear-gradient(45deg,rgba(255,255,255,.18) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.18) 0 2px,transparent 2px 9px)}
+.net:after{content:"";position:absolute;left:100%;top:100%;width:160px;height:6px;background:#d8dde0;border-radius:3px;transform-origin:0 50%;transform:rotate(40deg)}
+.top{position:absolute;z-index:4;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font-weight:800;font-size:21px;letter-spacing:-.03em}
+.top a{text-decoration:none;font-weight:600}
+.hc{position:absolute;z-index:4;left:clamp(20px,5vw,64px);bottom:clamp(30px,7vh,70px);right:clamp(20px,5vw,64px);pointer-events:none}
+.hc>*{pointer-events:auto}
+.hc h1{font-size:clamp(60px,9vw,156px);text-shadow:0 2px 30px rgba(0,0,0,.3)}
+.hc h1 .l2{display:block;font-size:.46em;letter-spacing:-.03em;color:var(--sun);opacity:0;transform:translateY(16px);transition:all .8s cubic-bezier(.2,.8,.2,1)}
+.hero.clean .hc h1 .l2{opacity:1;transform:none}
+.hc .row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-top:22px}
+.hc .btns{display:flex;gap:12px;flex-wrap:wrap}
+.meter{background:rgba(11,46,42,.7);backdrop-filter:blur(8px);padding:12px 16px;border-radius:12px;font-size:14px;min-width:240px}
+.meter .b{height:6px;background:rgba(255,255,255,.18);border-radius:3px;margin-top:8px}
+.meter .b i{display:block;height:100%;width:0;background:var(--aqua);border-radius:3px}
+
+.days{display:grid;grid-template-columns:1fr 1fr}
+.days>div{padding:clamp(80px,10vw,140px) clamp(20px,6vw,90px);min-height:70vh;display:flex;flex-direction:column;justify-content:flex-end}
+.days .mon{background:var(--swamp);color:#eef0d6}
+.days .tue{background:var(--aqua);color:var(--deep)}
+.days small{font-weight:600;font-size:16px;opacity:.8}
+.days h2{font-size:clamp(70px,10vw,170px);margin:6px 0 16px}
+.days p{max-width:30ch;font-size:20px}
+.days blockquote{grid-column:1/-1;background:var(--deep);color:#fff;padding:clamp(40px,5vw,70px) clamp(20px,6vw,90px);font-size:clamp(22px,2.2vw,32px)}
+.days cite{display:block;font-size:14px;color:#9cc0bb;margin-top:10px;font-style:normal}
+
+.critic{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.critic h2{font-size:clamp(44px,5.4vw,90px);max-width:15ch}
+.critic>p{margin:18px 0 50px;color:var(--muted);max-width:46ch}
+.gauge{position:relative;max-width:900px}
+.gauge .tr{height:64px;border-radius:14px;background:#dcecea;position:relative;overflow:visible}
+.gauge .tr i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:14px;background:linear-gradient(90deg,var(--aqua),#1d9aa1);transition:width 2s cubic-bezier(.2,.8,.2,1)}
+.gauge.go .tr i{width:100%}
+.gauge .m{display:flex;justify-content:space-between;margin-top:10px;font-size:14px;color:var(--muted);width:66.6%}
+.gauge .lab{position:absolute;right:0;top:-52px;font-weight:800;font-size:40px;letter-spacing:-.03em;color:#1d9aa1}
+.gauge .end100{position:absolute;left:66.6%;top:-10px;bottom:-30px;border-left:2px dashed var(--ink)}
+.critic blockquote{margin-top:60px;font-size:clamp(22px,2vw,30px);max-width:44ch}
+.critic cite{display:block;font-size:14px;color:var(--muted);margin-top:10px;font-style:normal}
+
+.work{padding:0 clamp(20px,6vw,90px) clamp(100px,12vw,160px)}
+.work .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.work h2{font-size:clamp(44px,5.4vw,88px)}
+.work .sc{font-weight:800;font-size:clamp(70px,8vw,120px);line-height:.85;letter-spacing:-.04em;color:#1d9aa1;text-align:right}
+.work .sc small{display:block;font-size:15px;letter-spacing:0;color:var(--muted);font-weight:500;margin-top:8px}
+.wg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.wg img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.work blockquote{margin-top:40px;font-size:clamp(22px,2vw,30px);max-width:40ch}
+.work cite{display:block;font-size:14px;color:var(--muted);margin-top:8px;font-style:normal}
+
+.end{background:var(--deep);color:#fff;padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.end h2{font-size:clamp(56px,8vw,138px);max-width:11ch}
+.end h2 span{color:var(--aqua)}
+.end p{margin:22px 0 30px;max-width:42ch;color:#c4dcd8}
+.end .row{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--deep);color:#8fb3ad;font-size:14px;padding:22px clamp(20px,6vw,90px);border-top:1px solid rgba(255,255,255,.08)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:900px){.hero{cursor:auto}.net{display:none}.days{grid-template-columns:1fr}.days>div{min-height:50vh}.wg{grid-template-columns:1fr 1fr}.work .sc{text-align:left}.gauge .lab{right:auto;left:66%;transform:none;font-size:28px}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}}
+</style></head><body>
+<header class="hero" id="hero">
+  <div class="bg" id="hbg"></div><canvas id="murk" aria-hidden="true"></canvas><div class="net" id="net" aria-hidden="true"></div>
+  <div class="top"><b>Phoenix Pool Solutions</b><a href="tel:+16026924973">(602) 692-4973</a></div>
+  <div class="hc"><h1 class="d">Swamp to oasis. <span class="l2">Called Monday, fixed Tuesday.</span></h1>
+    <div class="row"><div class="btns"><a class="btn s" href="#call">Rescue my green pool</a><a class="btn o" href="tel:+16026924973">Call Tommy</a></div>
+    <div class="meter"><span id="ml">Skim the pool with your cursor</span><div class="b"><i id="mb"></i></div></div></div></div>
+</header>
+
+<section class="days">
+  <div class="mon"><small>Monday</small><h2 class="d fade">Green.</h2><p class="fade">Your pool looks like a swamp. You call Phoenix Pool Solutions.</p></div>
+  <div class="tue"><small>Tuesday</small><h2 class="d fade">Tommy.</h2><p class="fade">He shows up, gets to work, and the water starts clearing the same day.</p></div>
+  <blockquote class="fade">“I called on Monday about my green pool and he showed up Tuesday.”<cite>Google review, 5 stars</cite></blockquote>
+</section>
+
+<section class="critic">
+  <h2 class="d fade">Tougher critics than most. 150% happy.</h2>
+  <p class="fade">One family's son owns a pool company in Colorado, so they know exactly what good work looks like.</p>
+  <div class="gauge fade" id="gauge"><div class="lab">150%</div><div class="tr"><i></i></div><div class="end100"></div><div class="m"><span>0%</span><span>Happy</span><span>100%</span></div></div>
+  <blockquote class="fade">“I have a son who owns a pool company in Colorado, so we tend to be a bit more critical. We are 150% happy with Tommy.”<cite>Google review</cite></blockquote>
+</section>
+
+<section class="work">
+  <div class="hd"><h2 class="d fade">Oases around Phoenix</h2><div class="sc fade">5.0<small>from 25 Google reviews</small></div></div>
+  <div class="wg"><img class="fade" data-src="IMG/1.jpg" alt="Clear freeform pool with pavers" loading="lazy"><img class="fade" data-src="IMG/6.jpg" alt="Clean pool with tiled edge" loading="lazy"><img class="fade" data-src="IMG/4.jpg" alt="Sparkling blue pool water" loading="lazy"><img class="fade" data-src="IMG/0.jpg" alt="Phoenix Pool Solutions truck" loading="lazy"></div>
+  <blockquote class="fade">“They never tried to get me to replace or fix more than what was necessary.”<cite>Google review</cite></blockquote>
+</section>
+
+<section class="end" id="call">
+  <h2 class="d fade">Green today? <span>Blue tomorrow.</span></h2>
+  <p class="fade">Text Tommy a photo of your pool. Green pool rescues, repairs and weekly service across Phoenix.</p>
+  <div class="row fade"><a class="btn a" href="sms:+16026924973?&body=Hi%20Tommy%2C%20my%20pool%20is%20green.%20Here%27s%20a%20photo.">Text a photo of your pool</a><a class="btn o" href="tel:+16026924973">Call (602) 692-4973</a></div>
+</section>
+<footer>Phoenix Pool Solutions, Phoenix AZ</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/phoenix-pool-solutions':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/phoenix-pool-solutions';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+document.getElementById('hbg').style.backgroundImage=`url(${IMG}/4.jpg)`;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+(()=>{const hero=document.getElementById('hero'),cv=document.getElementById('murk'),g=cv.getContext('2d'),net=document.getElementById('net'),mb=document.getElementById('mb'),ml=document.getElementById('ml');
+ let W,H,d,mask,mg,leaves=[];
+ function build(){d=Math.min(1.5,devicePixelRatio);W=cv.width=cv.clientWidth*d;H=cv.height=cv.clientHeight*d;
+  mask=document.createElement('canvas');mask.width=W;mask.height=H;mg=mask.getContext('2d');
+  const gr=mg.createLinearGradient(0,0,W,H);gr.addColorStop(0,'rgba(62,82,28,.94)');gr.addColorStop(1,'rgba(44,64,20,.96)');mg.fillStyle=gr;mg.fillRect(0,0,W,H);
+  for(let i=0;i<W*H/180;i++){mg.fillStyle=`rgba(${30+Math.random()*50},${50+Math.random()*50},${10+Math.random()*20},${.15+Math.random()*.3})`;const r=(2+Math.random()*18)*d;mg.beginPath();mg.arc(Math.random()*W,Math.random()*H,r,0,7);mg.fill()}
+  leaves=[...Array(28)].map(()=>({x:Math.random()*W,y:Math.random()*H,a:Math.random()*6,s:(10+Math.random()*16)*d,v:(Math.random()-.5)*.3}))}
+ build();addEventListener('resize',build);
+ const total=()=>{const s=mg.getImageData(0,0,W,H).data;let k=0,n=0;for(let i=3;i<s.length;i+=4*97){n++;if(s[i]>40)k++}return 1-k/n};
+ function wipe(x,y,r){mg.save();mg.globalCompositeOperation='destination-out';const gr=mg.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,'rgba(0,0,0,.9)');gr.addColorStop(1,'rgba(0,0,0,0)');mg.fillStyle=gr;mg.beginPath();mg.arc(x,y,r,0,7);mg.fill();mg.restore();
+  leaves.forEach(l=>{if(Math.hypot(l.x-x,l.y-y)<r*.8)l.gone=true})}
+ let px=null,py=null,user=false,done=false,lastCheck=0;
+ hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)*d,y=(e.clientY-r.top)*d;net.style.transform=`translate(${e.clientX-r.left}px,${e.clientY-r.top}px)`;user=true;
+  if(px!==null){const n=Math.ceil(Math.hypot(x-px,y-py)/(20*d));for(let k=1;k<=n;k++)wipe(px+(x-px)*k/n,py+(y-py)*k/n,80*d)}px=x;py=y});
+ hero.addEventListener('pointerleave',()=>{px=py=null});
+ const T0=performance.now();
+ (function f(){requestAnimationFrame(f);const t=(performance.now()-T0)/1000;
+  if(!user&&!reduce&&t>1){const row=Math.floor((t-1)*.55)%6,dir=row%2?-1:1,u=((t-1)*.55)%1,x=(dir>0?u:1-u)*W,y=H*(.12+row*.16);wipe(x,y,95*d);net.style.transform=`translate(${x/d}px,${y/d}px)`}
+  if(reduce&&!done){mg.clearRect(0,0,W,H)}
+  g.clearRect(0,0,W,H);g.drawImage(mask,0,0);
+  for(const l of leaves){if(l.gone)continue;l.x+=Math.sin(t*.4+l.a)*.25*d;l.y+=Math.cos(t*.3+l.a)*.2*d;l.a+=l.v*.01;g.save();g.translate(l.x,l.y);g.rotate(l.a);g.fillStyle='rgba(70,52,20,.85)';g.beginPath();g.ellipse(0,0,l.s,l.s*.45,0,0,7);g.fill();g.strokeStyle='rgba(40,30,10,.7)';g.lineWidth=1.2*d;g.beginPath();g.moveTo(-l.s,0);g.lineTo(l.s,0);g.stroke();g.restore()}
+  if(t-lastCheck>.4){lastCheck=t;const c=total();mb.style.width=Math.min(100,c*100/0.7)+'%';if(c>.62&&!done){done=true;hero.classList.add('clean');ml.textContent='Crystal clear. That was quick.'}}
+ })();})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.id==='gauge')setTimeout(()=>e.target.classList.add('go'),200);io.unobserve(e.target)}}),{threshold:.3});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script></body></html>
