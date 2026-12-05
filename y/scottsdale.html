@@ -22,7 +22,7 @@ a{color:inherit}img{display:block;max-width:100%}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap;position:relative}
 .dialw{position:relative;display:grid;place-items:center}
 .dial{width:min(520px,80vw);aspect-ratio:1;touch-action:none;cursor:grab;user-select:none}
-.dial:active{cursor:grabbing}
+.dial:active{cursor:grabbing}.dial:focus{outline:none}.dial:focus-visible{outline:3px solid #fff}
 .dial .face{fill:rgba(255,255,255,.14);stroke:rgba(255,255,255,.55);stroke-width:2}
 .dial .knob{fill:#fff;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}
 .dial text{fill:#fff;font-family:'Schibsted Grotesk'}
