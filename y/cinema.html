@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preview</title>
+<!--L-->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--bf),sans-serif;font-size:17px;line-height:1.6;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.d{font-family:var(--df),serif;font-weight:400;font-style:italic;letter-spacing:-.01em;line-height:1}
+.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:80;opacity:.08;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:g .6s steps(3) infinite}
+@keyframes g{33%{transform:translate(-2%,1%)}66%{transform:translate(1%,-2%)}}
+nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,4vw,56px);font-size:14px;letter-spacing:.04em}
+nav b{font-family:var(--df);font-style:italic;font-weight:400;font-size:22px;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:2px;background:var(--a);color:var(--bg);font-weight:600;font-size:15px;transition:transform .4s,box-shadow .4s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px -10px var(--a)}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#000}
+.sl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:kb 28s infinite}
+.sl:nth-child(2){animation-delay:7s}.sl:nth-child(3){animation-delay:14s}.sl:nth-child(4){animation-delay:21s}
+@keyframes kb{0%{opacity:0;transform:scale(1.18) translate(2%,1%)}5%{opacity:1}25%{opacity:1}30%{opacity:0;transform:scale(1.02) translate(-1%,-1%)}100%{opacity:0}}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.75)),linear-gradient(0deg,rgba(0,0,0,.6),transparent 50%)}
+.bar{position:absolute;left:0;right:0;height:11vh;background:#000;z-index:3;transition:height 1.6s cubic-bezier(.7,0,.2,1)}
+.bar.t{top:0}.bar.b{bottom:0}
+.hero.open .bar{height:7vh}
+.hc{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px}
+.pre{font-size:13px;letter-spacing:.35em;text-transform:uppercase;opacity:0;animation:fi 2s .6s forwards}
+.hc h1{font-size:clamp(56px,9vw,150px);margin:22px 0 28px;color:#fff;text-shadow:0 4px 40px rgba(0,0,0,.5)}
+.hc h1 span{display:block;opacity:0;filter:blur(12px);animation:fb 1.8s cubic-bezier(.2,.7,.2,1) forwards}
+.hc h1 span+span{animation-delay:.5s}
+@keyframes fb{to{opacity:1;filter:none}}@keyframes fi{to{opacity:.85}}
+.hc .ctas{display:flex;gap:12px;opacity:0;animation:fi 1.5s 1.6s forwards}
+.sub{position:absolute;bottom:2.4vh;left:0;right:0;z-index:5;text-align:center;color:#ffe27a;font-size:clamp(15px,1.4vw,19px);text-shadow:0 2px 4px #000;padding:0 8vw;transition:opacity .8s;font-family:var(--bf)}
+.meta{position:absolute;bottom:14vh;right:clamp(20px,4vw,56px);z-index:5;text-align:right;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.meta b{display:block;font-family:var(--df);font-style:italic;font-size:44px;letter-spacing:0;text-transform:none;color:var(--a)}
+.wrap{width:min(1200px,calc(100% - 40px));margin:0 auto}
+.sh{padding:130px 0 50px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.sh h2{font-size:clamp(44px,6vw,90px)}
+.sh p{max-width:380px;opacity:.7}
+.scene{position:relative;height:72vh;min-height:420px;overflow:hidden;margin-bottom:8px}
+.scene .bg{position:absolute;inset:-12% 0;background-size:cover;background-position:center;will-change:transform}
+.scene:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.75),rgba(0,0,0,.1) 60%)}
+.scene .tx{position:absolute;left:clamp(20px,6vw,90px);bottom:clamp(30px,8vh,80px);z-index:2;max-width:560px}
+.scene small{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--a)}
+.scene h3{font-size:clamp(40px,5vw,76px);margin:10px 0}
+.scene p{opacity:.85}
+.crit{display:grid;grid-template-columns:1fr 1fr;gap:70px 60px;padding-bottom:120px}
+.crit blockquote{font-family:var(--df);font-style:italic;font-size:clamp(24px,2.3vw,34px);line-height:1.25}
+.crit .st{color:var(--a);letter-spacing:6px;font-size:20px;display:block;margin-bottom:16px}
+.crit cite{display:block;font-family:var(--bf);font-style:normal;font-size:13px;letter-spacing:.2em;text-transform:uppercase;opacity:.6;margin-top:18px}
+.cred{position:relative;height:100vh;overflow:hidden;background:#000;text-align:center}
+.roll{position:absolute;left:0;right:0;top:100%;animation:roll 38s linear infinite}
+@keyframes roll{to{transform:translateY(calc(-100% - 100vh))}}
+.roll h4{font-size:13px;letter-spacing:.35em;text-transform:uppercase;opacity:.6;margin:50px 0 12px;font-family:var(--bf);font-weight:500}
+.roll p{font-family:var(--df);font-style:italic;font-size:30px;line-height:1.5}
+.cta{position:absolute;inset:auto 0 0 0;z-index:2;padding:60px 20px 70px;background:linear-gradient(transparent,#000 40%);text-align:center}
+.cta h2{font-size:clamp(40px,5vw,72px);margin-bottom:14px}
+.cta .ph{display:block;font-size:clamp(26px,3vw,40px);color:var(--a);margin-bottom:24px;font-family:var(--df);font-style:italic}
+.cta .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{padding:28px;text-align:center;font-size:13px;opacity:.5;background:#000}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s,transform 1.2s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.crit{grid-template-columns:1fr}.meta{display:none}}
+</style></head><body><div class="grain"></div><script>
+const {L,p,esc,f,imgs,sc,stars,sms,fonts,reveal,H,svc}=C;
+const V=[{bg:'#0b0a09',ink:'#f3ece1',a:'#e0b15a',df:'Playfair Display',bf:'Inter'},{bg:'#070b12',ink:'#e8eef7',a:'#ff8a3d',df:'Instrument Serif',bf:'Inter'}][(L.v||0)%2];
+for(const k in V)document.documentElement.style.setProperty('--'+k,['df','bf'].includes(k)?`'${V[k]}'`:V[k]);
+fonts([V.df==='Playfair Display'?'Playfair Display:ital,wght@0,400;1,400':'Instrument Serif:ital@0;1','Inter:wght@400;500;600']);
+const CT=`<a class="btn" href="tel:${L.t}">Call ${esc(L.p)}</a><a class="btn o" href="${sms('Hi '+L.n+', I saw your website and would like a free estimate.')}">Text us</a>`;
+document.body.insertAdjacentHTML('beforeend',`
+<nav><b>${esc(L.n)}</b><a class="btn" href="#contact">${esc(p.cta)}</a></nav>
+<section class="hero">${imgs.slice(0,4).map(u=>`<div class="sl" style="background-image:url('${u}')"></div>`).join('')}<div class="vig"></div><div class="bar t"></div><div class="bar b"></div>
+<div class="hc"><div class="pre">${esc(L.n)} presents</div><h1 class="d"><span>${esc(H[0])}</span><span>${esc(H[1])}</span></h1><div class="ctas">${CT}</div></div>
+<div class="meta"><b>${sc} ${stars[0]}</b>${L.rv} reviews in ${esc(L.c)}</div>
+<div class="sub" id="sub"></div></section>
+<div class="wrap sh"><h2 class="d rv">Now showing</h2><p class="rv">${esc(f(p.sub))}</p></div>
+${svc.map((s,i)=>`<section class="scene"><div class="bg" style="background-image:url('${imgs[(i+1)%imgs.length]}')"></div><div class="tx rv"><small>Scene ${i+1}</small><h3 class="d">${esc(s[0])}</h3><p>${esc(s[1])}</p></div></section>`).join('')}
+<div class="wrap sh"><h2 class="d rv">The critics agree</h2><p class="rv">${sc} stars from ${L.rv} Google reviews.</p></div>
+<div class="wrap crit">${L.r.map(r=>`<blockquote class="rv"><span class="st">${stars}</span>“${esc(r)}”<cite>Verified Google review</cite></blockquote>`).join('')}</div>
+<section class="cred" id="contact"><div class="roll"><h4>A ${esc(L.c)} production</h4><p>${esc(L.n)}</p><h4>Starring</h4>${svc.map(s=>`<p>${esc(s[0])}</p>`).join('')}<h4>With</h4><p>${L.rv} five-star reviews</p><h4>Filmed on location</h4><p>${esc(L.c)} and nearby</p></div>
+<div class="cta"><h2 class="d">${esc(p.end)}</h2><a class="ph" href="tel:${L.t}">${esc(L.p)}</a><div class="ctas">${CT}</div></div></section>
+<footer>© ${new Date().getFullYear()} ${esc(L.n)} — ${esc(L.c)}</footer>`);
+setTimeout(()=>document.querySelector('.hero').classList.add('open'),400);
+const sub=document.getElementById('sub');let si=0;const ss=()=>{sub.style.opacity=0;setTimeout(()=>{sub.textContent='— “'+L.r[si%L.r.length]+'”';sub.style.opacity=1;si++},700)};ss();setInterval(ss,6500);
+const bgs=[...document.querySelectorAll('.scene .bg')];addEventListener('scroll',()=>{for(const b of bgs){const r=b.parentElement.getBoundingClientRect();b.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*-.12}px)`}},{passive:true});
+reveal();
+</script></body></html>

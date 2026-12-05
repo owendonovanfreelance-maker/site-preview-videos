@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preview</title>
+<!--L-->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--bf),sans-serif;font-size:17px;line-height:1.6;overflow-x:clip;background-image:radial-gradient(color-mix(in srgb,var(--ink) 9%,transparent) 1px,transparent 1px);background-size:22px 22px}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.d{font-family:var(--df),sans-serif;font-weight:800;letter-spacing:-.035em;line-height:.95}
+.h{font-family:'Caveat',cursive;font-weight:600}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,4vw,56px);position:relative;z-index:5}
+nav b{font-family:var(--df);font-size:21px;font-weight:800;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;border-radius:14px;background:var(--a);color:#fff;font-weight:700;font-size:15px;box-shadow:0 4px 0 color-mix(in srgb,var(--a) 60%,#000);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 color-mix(in srgb,var(--a) 60%,#000)}
+.btn.o{background:#fff;color:var(--ink);box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 25%,transparent)}
+.hero{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:calc(100svh - 80px);padding:0 clamp(20px,4vw,56px) 40px;gap:20px}
+.hero h1{font-size:clamp(56px,7vw,124px)}
+.hero h1 u{text-decoration:none;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--a) 35%,transparent) 62% 90%,transparent 90%)}
+.hero p{max-width:480px;margin:24px 0 30px;font-size:18px;opacity:.8}
+.stamp{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:8px 14px;border:2px dashed var(--a);border-radius:10px;color:var(--a);font-weight:700;transform:rotate(-2deg)}
+.pile{position:relative;height:min(78vh,720px)}
+.pol{position:absolute;width:min(300px,24vw);background:#fff;padding:12px 12px 52px;box-shadow:0 18px 30px -12px rgba(0,0,0,.35),0 2px 4px rgba(0,0,0,.08);cursor:grab;touch-action:none;transition:box-shadow .2s}
+.pol:active{cursor:grabbing;box-shadow:0 30px 50px -14px rgba(0,0,0,.45)}
+.pol img{width:100%;aspect-ratio:1;object-fit:cover;pointer-events:none}
+.pol span{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-family:'Caveat',cursive;font-size:24px;font-weight:600}
+.pol:before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;margin-left:-45px;background:rgba(255,240,180,.75);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.note{position:absolute;right:4%;bottom:2%;font-size:28px;color:var(--a);transform:rotate(-6deg);display:flex;align-items:center;gap:8px}
+.wrap{width:min(1200px,calc(100% - 40px));margin:0 auto}
+.sh{padding:110px 0 40px;text-align:center}
+.sh .h{font-size:30px;color:var(--a);display:block;transform:rotate(-2deg)}
+.sh h2{font-size:clamp(42px,5vw,80px)}
+.list{max-width:820px;margin:0 auto;background:#fff;border-radius:6px;padding:clamp(30px,5vw,60px);box-shadow:0 30px 60px -30px rgba(0,0,0,.25);background-image:linear-gradient(90deg,transparent 64px,rgba(220,80,80,.3) 64px 66px,transparent 66px),repeating-linear-gradient(transparent 0 47px,rgba(80,120,200,.18) 47px 48px);padding-left:90px}
+.li{display:flex;gap:18px;align-items:flex-start;min-height:96px}
+.li svg{flex:none;width:34px;height:34px;margin-top:4px}
+.li svg path{stroke:var(--a);stroke-width:4;fill:none;stroke-linecap:round;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .8s .2s}
+.li.in svg path{stroke-dashoffset:0}
+.li b{font-family:var(--df);font-size:clamp(24px,2.4vw,34px);letter-spacing:-.02em;display:block;line-height:1.2}
+.li small{font-family:'Caveat',cursive;font-size:22px;opacity:.75}
+.notes{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;padding:10px 0 40px}
+.sn{padding:34px;min-height:230px;box-shadow:0 20px 30px -16px rgba(0,0,0,.3);font-family:'Caveat',cursive;font-size:clamp(24px,2.1vw,30px);line-height:1.25;position:relative}
+.sn:nth-child(4n+1){background:#fff3a6;transform:rotate(-1.6deg)}.sn:nth-child(4n+2){background:#ffd6e0;transform:rotate(1.2deg)}.sn:nth-child(4n+3){background:#cdeffd;transform:rotate(.8deg)}.sn:nth-child(4n){background:#d9f7c9;transform:rotate(-1deg)}
+.sn i{display:block;font-size:20px;opacity:.6;margin-top:12px;font-style:normal}
+.sheet{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:#1c1a17;padding:14px;border-radius:4px}
+.sheet img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:saturate(1.05)}
+.sheet small{color:#f0c040;font-family:monospace;font-size:11px;display:block;margin:2px 0 6px}
+.env{max-width:820px;margin:120px auto;background:#fff;border-radius:10px;padding:clamp(36px,6vw,70px);text-align:center;position:relative;box-shadow:0 40px 70px -30px rgba(0,0,0,.35)}
+.env:before{content:"";position:absolute;inset:10px;border:3px dashed color-mix(in srgb,var(--a) 50%,transparent);border-radius:6px;pointer-events:none}
+.env h2{font-size:clamp(38px,4.4vw,64px)}
+.env a.p{display:block;font-family:var(--df);font-weight:800;font-size:clamp(30px,3.4vw,48px);color:var(--a);margin:16px 0 28px}
+.env .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{padding:20px;text-align:center;font-size:13px;opacity:.55}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.pol{width:46vw}.notes{grid-template-columns:1fr}.sheet{grid-template-columns:1fr 1fr}}
+</style></head><body><script>
+const {L,p,esc,f,imgs,med,sc,stars,sms,fonts,reveal,H,svc}=C;
+const V=[{bg:'#efe6d8',ink:'#2b2117',a:'#d9480f',df:'Bricolage Grotesque',bf:'Inter'},{bg:'#eef1e6',ink:'#1f2a1b',a:'#4d7c0f',df:'Bricolage Grotesque',bf:'Inter'}][(L.v||0)%2];
+for(const k in V)document.documentElement.style.setProperty('--'+k,['df','bf'].includes(k)?`'${V[k]}'`:V[k]);
+fonts(['Bricolage Grotesque:opsz,wght@12..96,700;12..96,800','Inter:wght@400;500;700','Caveat:wght@600']);
+const POS=[[4,6,-8],[38,2,6],[18,36,-3],[52,30,9],[2,52,4],[40,58,-6]];
+const CK='<svg viewBox="0 0 34 34"><path d="M5 18 L14 27 L30 6"/></svg>';
+document.body.insertAdjacentHTML('beforeend',`
+<nav><b>${esc(L.n)}</b><a class="btn" href="#contact">${esc(p.cta)}</a></nav>
+<section class="hero"><div><div class="stamp">${stars} ${sc} · ${L.rv} reviews</div><h1 class="d">${esc(H[0])}<br><u>${esc(H[1])}</u></h1><p>${esc(f(p.sub))}</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="tel:${L.t}">Call ${esc(L.p)}</a><a class="btn o" href="${sms('Hi '+L.n+', I saw your website and would like a free estimate.')}">Text us</a></div></div>
+<div class="pile" id="pile">${med.slice(0,6).map((u,i)=>`<div class="pol" style="left:${POS[i][0]}%;top:${POS[i][1]}%;transform:rotate(${POS[i][2]}deg)"><img src="${u}" alt=""><span>${esc(svc[i%svc.length][0])}</span></div>`).join('')}
+<div class="note h">drag the photos <svg width="44" height="30" viewBox="0 0 44 30"><path d="M2 20 C 14 2, 28 2, 40 14 M40 14 l-9 -1 M40 14 l-2 -9" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></div></div></section>
+<div class="wrap sh"><span class="h rv">here's what we do</span><h2 class="d rv">The checklist</h2></div>
+<div class="wrap"><div class="list">${svc.map(s=>`<div class="li rv">${CK}<div><b>${esc(s[0])}</b><small>${esc(s[1])}</small></div></div>`).join('')}</div></div>
+<div class="wrap sh"><span class="h rv">notes from the neighbors</span><h2 class="d rv">${sc} stars, ${L.rv} reviews</h2></div>
+<div class="wrap notes">${L.r.map(r=>`<div class="sn rv">“${esc(r)}”<i>— Google review</i></div>`).join('')}</div>
+<div class="wrap sh"><span class="h rv">the contact sheet</span><h2 class="d rv">Straight from the job site</h2></div>
+<div class="wrap"><div class="sheet rv">${med.map((u,i)=>`<div><img src="${u}" alt="" loading="lazy"><small>${String(i+1).padStart(2,'0')}A ▸ ${esc(L.c.toUpperCase())}</small></div>`).join('')}</div></div>
+<div class="wrap"><div class="env" id="contact"><span class="h" style="font-size:28px;color:var(--a)">drop us a line</span><h2 class="d">${esc(p.end)}</h2><a class="p" href="tel:${L.t}">${esc(L.p)}</a><div class="row"><a class="btn" href="tel:${L.t}">${esc(p.cta)}</a><a class="btn o" href="${sms('Hi '+L.n+', I saw your website and would like a free estimate.')}">Send a text</a></div></div></div>
+<footer>© ${new Date().getFullYear()} ${esc(L.n)} · ${esc(L.c)}</footer>`);
+let z=10;document.querySelectorAll('.pol').forEach(el=>{let sx,sy,ox,oy,rot=parseFloat(el.style.transform.match(/-?\d+/)[0]);
+el.addEventListener('pointerdown',e=>{el.setPointerCapture(e.pointerId);el.style.zIndex=++z;sx=e.clientX;sy=e.clientY;ox=el.offsetLeft;oy=el.offsetTop;el.style.transform=`rotate(${rot}deg) scale(1.05)`});
+el.addEventListener('pointermove',e=>{if(sx===undefined)return;el.style.left=ox+e.clientX-sx+'px';el.style.top=oy+e.clientY-sy+'px';el.style.transform=`rotate(${rot+(e.clientX-sx)*.03}deg) scale(1.05)`});
+el.addEventListener('pointerup',()=>{sx=undefined;el.style.transform=`rotate(${rot}deg)`})});
+reveal();
+</script></body></html>

@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Loading…</title><style>body{background:#111;margin:0}</style></head><body><script>
+(async()=>{const s=new URLSearchParams(location.search).get('s')||location.pathname.split('/').filter(Boolean).pop();
+const B=/^(localhost|127\.)/.test(location.hostname)?'/':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/';
+const g=u=>fetch(B+u,{cache:'no-cache'}).then(r=>r.ok?r.text():Promise.reject(r.status));
+try{const L=JSON.parse(await g('l2/'+s+'.json'));const [h,c]=await Promise.all([g('y/'+L.y+'.html'),g('c.js')]);
+document.open();document.write(h.replace('<!--L-->','<script>window.L='+JSON.stringify(L).replace(/</g,'\\u003c')+'<\/script><script>'+c.replace(/<\/script/gi,'<\\/script')+'<\/script>'));document.close()}
+catch(e){document.body.innerHTML='<p style="color:#aaa;font:16px sans-serif;padding:40px">Preview not found.</p>'}})();
+</script></body></html>

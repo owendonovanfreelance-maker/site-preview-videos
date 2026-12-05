@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preview</title>
+<!--L-->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--bf),serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block}
+.m{font-family:var(--mf),sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.86}
+.cv{position:relative;height:100svh;min-height:680px;overflow:hidden;color:#fff}
+.cv>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:cz 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes cz{to{transform:scale(1)}}
+.cv:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),transparent 30%,transparent 55%,rgba(0,0,0,.65))}
+.cv>*:not(img){z-index:2}.cv>.mast{position:relative}
+.mast{display:flex;justify-content:space-between;align-items:flex-start;padding:22px clamp(18px,3vw,44px) 0}
+.mast h1{font-size:clamp(64px,13vw,210px);color:var(--a);text-shadow:0 4px 30px rgba(0,0,0,.25);opacity:0;transform:translateY(-30px);animation:dn 1s .4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes dn{to{opacity:1;transform:none}}
+.issue{text-align:right;font-family:var(--bf);font-size:14px;line-height:1.4;padding-top:10px}
+.lines{position:absolute;left:clamp(18px,3vw,44px);bottom:clamp(24px,5vh,60px);max-width:560px}
+.lines div{opacity:0;transform:translateX(-20px);animation:sl .8s cubic-bezier(.2,.7,.2,1) forwards}
+.lines div:nth-child(1){animation-delay:1s}.lines div:nth-child(2){animation-delay:1.2s}.lines div:nth-child(3){animation-delay:1.4s}
+@keyframes sl{to{opacity:1;transform:none}}
+.lines .k{font-size:clamp(38px,5vw,76px);line-height:.95;margin-bottom:12px;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+.lines .s{font-family:var(--bf);font-size:clamp(17px,1.5vw,21px);font-style:italic;margin-top:12px;border-left:4px solid var(--a);padding-left:14px}
+.badge{position:absolute;right:clamp(18px,4vw,70px);top:40%;width:clamp(130px,14vw,190px);aspect-ratio:1;border-radius:50%;background:var(--a);color:var(--ink);display:grid;place-items:center;text-align:center;transform:rotate(-12deg) scale(0);animation:bg .7s 1.7s cubic-bezier(.3,1.6,.5,1) forwards;font-family:var(--mf);text-transform:uppercase;line-height:.9}
+.badge b{display:block;font-size:clamp(46px,5vw,70px);font-weight:400}
+.badge span{font-size:15px}
+@keyframes bg{to{transform:rotate(-12deg) scale(1)}}
+.bc{position:absolute;right:clamp(18px,3vw,44px);bottom:clamp(24px,5vh,60px);background:#fff;color:#000;padding:10px 12px 6px;text-align:center;font-family:monospace;font-size:12px}
+.bc i{display:block;height:50px;width:150px;background:repeating-linear-gradient(90deg,#000 0 2px,#fff 2px 4px,#000 4px 5px,#fff 5px 8px,#000 8px 11px,#fff 11px 12px);margin-bottom:4px}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+.toc{display:grid;grid-template-columns:1fr 1.3fr;gap:60px;padding:110px 0 90px;border-bottom:3px solid var(--ink)}
+.toc h2{font-size:clamp(70px,9vw,140px)}
+.toc ol{list-style:none}
+.toc li{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:18px 0;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.toc li b{font-family:var(--mf);font-size:44px;color:var(--a2);font-weight:400;line-height:1}
+.toc li h3{font-family:var(--mf);text-transform:uppercase;font-weight:400;font-size:26px;letter-spacing:.01em}
+.toc li p{font-size:16px;line-height:1.5;opacity:.75;margin-top:4px}
+.feat{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;padding:100px 0;align-items:start}
+.feat .k{font-size:clamp(52px,6vw,96px);margin-bottom:26px}
+.feat .by{font-family:var(--mf);text-transform:uppercase;font-size:15px;color:var(--a2);margin-bottom:22px}
+.feat p{font-size:19px;line-height:1.65;margin-bottom:18px;columns:1}
+.feat p.dc:first-letter{float:left;font-family:var(--mf);font-size:96px;line-height:.8;padding:6px 10px 0 0;color:var(--a2)}
+.feat figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.feat figcaption{font-size:13px;font-style:italic;margin-top:8px;opacity:.7}
+.pull{font-family:var(--mf);text-transform:uppercase;font-size:clamp(34px,3.6vw,54px);line-height:.95;border-top:6px solid var(--a2);border-bottom:6px solid var(--a2);padding:22px 0;margin:30px 0}
+.spread{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:300px 300px;gap:10px;padding-bottom:100px}
+.spread img{width:100%;height:100%;object-fit:cover}
+.spread img:first-child{grid-row:span 2}
+.spread img:nth-child(4){grid-column:span 2}
+.letters{background:var(--ink);color:var(--paper);padding:100px 0}
+.letters h2{font-size:clamp(60px,8vw,120px);margin-bottom:46px;color:var(--a)}
+.lg{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 56px}
+.lg div{border-top:1px solid rgba(255,255,255,.3);padding-top:18px;font-size:18px;line-height:1.6}
+.lg div:before{content:"Dear editor,";display:block;font-style:italic;opacity:.6;margin-bottom:8px}
+.lg cite{display:block;margin-top:10px;font-style:normal;font-family:var(--mf);text-transform:uppercase;font-size:15px;color:var(--a)}
+.sub{padding:110px 0;text-align:center}
+.sub .card{border:3px dashed var(--ink);padding:60px 30px;max-width:900px;margin:0 auto;position:relative}
+.sub .card:before{content:"\2702";position:absolute;top:-18px;left:30px;background:var(--paper);padding:0 8px;font-size:26px}
+.sub h2{font-size:clamp(56px,7vw,110px);margin-bottom:16px}
+.sub p{font-size:19px;margin-bottom:30px}
+.btn{display:inline-block;font-family:var(--mf);text-transform:uppercase;font-size:24px;padding:16px 30px;background:var(--a2);color:#fff;margin:4px}
+.btn.o{background:transparent;color:var(--ink);border:3px solid var(--ink)}
+footer{border-top:3px solid var(--ink);padding:22px;text-align:center;font-family:var(--mf);text-transform:uppercase;font-size:15px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s}.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.toc,.feat{grid-template-columns:1fr}.spread{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.spread img:first-child{grid-row:auto;grid-column:span 2}.lg{grid-template-columns:1fr}.badge{top:28%}.bc{display:none}}
+</style></head><body><script>
+const {L,p,esc,f,imgs,med,sc,stars,sms,fonts,reveal,H,svc}=C;
+const V=[{mf:'Anton',bf:'Newsreader',paper:'#f6f2ea',ink:'#141414',a:'#ffe14d',a2:'#e63312'},{mf:'Bebas Neue',bf:'Newsreader',paper:'#f1f4f7',ink:'#0d1b2a',a:'#7cf5e0',a2:'#1d4ed8'}][(L.v||0)%2];
+for(const k in V)document.documentElement.style.setProperty('--'+k,['mf','bf'].includes(k)?`'${V[k]}'`:V[k]);
+fonts([V.mf,'Newsreader:ital,wght@0,400;1,400']);
+const mo=new Date().toLocaleString('en-US',{month:'long',year:'numeric'});
+const words=L.n.split(' ');const mast=words.length>2?words.slice(0,2).join(' '):L.n;
+document.body.insertAdjacentHTML('beforeend',`
+<header class="cv"><img src="${imgs[0]}" alt="">
+<div class="mast"><h1 class="m">${esc(mast)}</h1><div class="issue">${esc(mo)} issue<br>${esc(L.c)} edition</div></div>
+<div class="badge"><div><b>${sc}</b><span>${L.rv} reviews</span></div></div>
+<div class="lines"><div class="m k">${esc(H[0])}<br>${esc(H[1])}</div><div class="s">“${esc(L.r[0].slice(0,110))}${L.r[0].length>110?'…':''}”</div><div class="s" style="border:0;padding:0;font-style:normal;font-weight:600">Inside: ${svc.slice(0,3).map(s=>esc(s[0])).join(', ')}</div></div>
+<div class="bc"><i></i>${esc(L.p)}</div></header>
+<div class="wrap toc"><h2 class="m rv">In this issue</h2><ol>${svc.map((s,i)=>`<li class="rv"><b>${String(i*6+4).padStart(2,'0')}</b><div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div></li>`).join('')}</ol></div>
+<div class="wrap feat"><div><div class="m k rv">Better ${esc(p.w)} for ${esc(L.c)}</div><div class="by rv">The cover story</div>
+<p class="dc rv">${esc(f(p.sub))} ${esc(L.n)} has earned a ${sc}-star rating across ${L.rv} Google reviews, and the people who wrote them keep saying the same things.</p>
+<div class="pull rv">“${esc(L.r[1]||L.r[0]).slice(0,120)}”</div>
+<p class="rv">Every job starts with a straight conversation about what you want and what it will cost. Then the work gets done properly, and the site gets left cleaner than it was found.</p></div>
+<figure class="rv"><img src="${med[1%med.length]}" alt=""><figcaption>Recent work in ${esc(L.c)}.</figcaption></figure></div>
+<div class="wrap spread">${imgs.slice(1,5).concat(med.slice(5,6)).slice(0,4).map(u=>`<img class="rv" src="${u}" alt="" loading="lazy">`).join('')}</div>
+<section class="letters"><div class="wrap"><h2 class="m rv">Letters</h2><div class="lg">${L.r.map(r=>`<div class="rv">${esc(r)}<cite>${stars} Google review</cite></div>`).join('')}</div></div></section>
+<section class="sub"><div class="wrap"><div class="card rv"><h2 class="m">${esc(p.end)}</h2><p>Call ${esc(L.p)} for a free quote. ${esc(L.c)} and nearby.</p><a class="btn" href="tel:${L.t}">${esc(p.cta)}</a><a class="btn o" href="${sms('Hi '+L.n+', I saw your website and would like a quote.')}">Send a text</a></div></div></section>
+<footer>${esc(L.n)} · ${esc(L.c)}</footer>`);
+reveal();
+</script></body></html>

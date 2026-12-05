@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preview</title>
+<!--L-->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--bf),sans-serif;font-size:17px;line-height:1.6}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.d{font-family:var(--df),serif;font-weight:400;letter-spacing:-.02em;line-height:.95}
+.grid{display:grid;grid-template-columns:44% 56%}
+.left{position:sticky;top:0;height:100vh;padding:clamp(24px,4vw,60px);display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--line)}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.top b{font-weight:600}
+.sec{font-family:var(--df);font-size:clamp(20px,1.6vw,26px);color:var(--a);height:1.2em;overflow:hidden}
+.sec span{display:block;line-height:1.2em;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.left h1{font-size:clamp(52px,6.4vw,112px);margin:16px 0 24px}
+.left h1 i{font-style:italic;color:var(--a)}
+.left p{max-width:440px;opacity:.75}
+.bot{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.rate{font-size:13px;opacity:.75}.rate b{display:block;font-family:var(--df);font-size:46px;line-height:1;opacity:1;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:500;font-size:15px;transition:background .3s,transform .4s}
+.btn:hover{background:var(--a);transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.right{padding:clamp(16px,2vw,28px)}
+.ph{position:relative;height:92vh;margin-bottom:clamp(16px,2vw,28px);overflow:hidden;border-radius:6px;clip-path:inset(8% 8% 8% 8% round 6px);transition:clip-path 1.4s cubic-bezier(.2,.7,.2,1)}
+.ph.in{clip-path:inset(0 0 0 0 round 6px)}
+.ph img{width:100%;height:115%;object-fit:cover;transform:translateY(-6%)}
+.ph span{position:absolute;left:20px;bottom:18px;color:#fff;font-size:13px;letter-spacing:.06em;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.blk{padding:clamp(40px,7vw,110px) clamp(10px,3vw,40px);margin-bottom:clamp(16px,2vw,28px)}
+.blk h2{font-size:clamp(40px,4.4vw,72px);margin-bottom:30px}
+.sv{border-top:1px solid var(--line)}
+.sv div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);transition:padding .5s}
+.sv div:hover{padding-left:16px}
+.sv b{font-family:var(--df);font-weight:400;font-size:clamp(26px,2.4vw,38px)}
+.sv small{opacity:.6;text-align:right;max-width:260px}
+.q{background:var(--card);padding:clamp(30px,4vw,60px);border-radius:6px;margin-bottom:16px}
+.q p{font-family:var(--df);font-size:clamp(24px,2.2vw,34px);line-height:1.2}
+.q small{display:block;margin-top:18px;font-size:13px;opacity:.6}
+.q .st{color:var(--a);letter-spacing:4px}
+.end{background:var(--ink);color:var(--bg);border-radius:6px}
+.end h2{color:var(--bg)}.end .btn{background:var(--bg);color:var(--ink)}.end .btn.o{background:transparent;color:var(--bg);box-shadow:inset 0 0 0 1px var(--bg)}
+.end a.big{display:block;font-family:var(--df);font-size:clamp(34px,3.6vw,56px);margin-bottom:26px;color:var(--a)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.left{position:relative;height:auto;min-height:90vh;border:0}.ph{height:60vh}}
+</style></head><body><script>
+const {L,p,esc,f,imgs,sc,stars,sms,fonts,H,svc}=C;
+const V=[{bg:'#f3efe6',ink:'#1d1b16',a:'#c2410c',card:'#ebe5d8',line:'#d9d1c1',df:'Instrument Serif',bf:'Inter'},{bg:'#eaf0ee',ink:'#0f1f1c',a:'#0f766e',card:'#dde7e3',line:'#c5d3ce',df:'Fraunces',bf:'Manrope'}][(L.v||0)%2];
+for(const k in V)document.documentElement.style.setProperty('--'+k,['df','bf'].includes(k)?`'${V[k]}'`:V[k]);
+fonts([V.df==='Fraunces'?'Fraunces:ital,wght@0,400;1,400':'Instrument Serif:ital@0;1',V.bf+':wght@400;500;600']);
+const SEC=['Introducing','Our work','What we do','In their words','Get in touch'];
+document.body.insertAdjacentHTML('beforeend',`<div class="grid">
+<aside class="left"><div class="top"><b>${esc(L.n)}</b><a href="tel:${L.t}">${esc(L.p)}</a></div>
+<div><div class="sec"><span id="sec">${SEC.map(s=>s).join('<br>')}</span></div><h1 class="d">${esc(H[0])}<br><i>${esc(H[1])}</i></h1><p>${esc(f(p.sub))}</p></div>
+<div class="bot"><div class="rate"><b>${sc} ${stars[0]}</b>${L.rv} Google reviews</div><div class="row"><a class="btn" href="#contact">${esc(p.cta)}</a></div></div></aside>
+<main class="right">
+<div class="ph" data-s="0"><img src="${imgs[0]}" alt=""><span>${esc(L.c)}</span></div>
+<div class="ph" data-s="1"><img src="${imgs[1%imgs.length]}" alt=""><span>${esc(svc[0][0])}</span></div>
+<div class="blk" data-s="2"><h2 class="d">What we do</h2><div class="sv">${svc.map(s=>`<div><b>${esc(s[0])}</b><small>${esc(s[1])}</small></div>`).join('')}</div></div>
+<div class="ph" data-s="2"><img src="${imgs[2%imgs.length]}" alt=""><span>${esc(svc[1][0])}</span></div>
+<div class="blk" data-s="3"><h2 class="d">${sc} stars, ${L.rv} reviews</h2>${L.r.map(r=>`<div class="q"><span class="st">${stars}</span><p>“${esc(r)}”</p><small>Verified Google review</small></div>`).join('')}</div>
+<div class="ph" data-s="3"><img src="${imgs[3%imgs.length]}" alt=""><span>${esc(svc[2][0])}</span></div>
+<div class="blk end" id="contact" data-s="4"><h2 class="d">${esc(p.end)}</h2><a class="big" href="tel:${L.t}">${esc(L.p)}</a><div class="row"><a class="btn" href="tel:${L.t}">${esc(p.cta)}</a><a class="btn o" href="${sms('Hi '+L.n+', I saw your website and would like a free estimate.')}">Send a text</a></div></div>
+</main></div>`);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');}}),{threshold:.2});document.querySelectorAll('.ph').forEach(x=>io.observe(x));
+const sec=document.getElementById('sec'),items=[...document.querySelectorAll('[data-s]')],lh=sec.parentElement.clientHeight;
+addEventListener('scroll',()=>{let cur=0;for(const it of items){if(it.getBoundingClientRect().top<innerHeight*.5)cur=+it.dataset.s}sec.style.transform=`translateY(${-cur*sec.parentElement.clientHeight}px)`;
+for(const im of document.querySelectorAll('.ph img')){const r=im.parentElement.getBoundingClientRect();im.style.transform=`translateY(${-6+(r.top/innerHeight)*-6}%)`}},{passive:true});
+</script></body></html>
