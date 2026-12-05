@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overflow Pools | Pool remodels and builds in Phoenix</title>
+<meta name="description" content="Phoenix pool builds and remodels that save what is worth keeping. Rated 5.0 on Google.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--dusk:#17122a;--dusk2:#241b3d;--sand:#f1e7da;--clay:#c96f4a;--water:#55c4cf;--ink:#1d1830;--muted:#6f6680}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Instrument Sans',sans-serif;font-size:18px;line-height:1.6;background:var(--sand);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.d{font-family:'Bodoni Moda',serif;font-weight:400;letter-spacing:-.015em;line-height:.98}
+:focus-visible{outline:2px solid var(--water);outline-offset:3px}
+.btn{display:inline-block;padding:16px 28px;border-radius:2px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.w{background:var(--sand);color:var(--dusk)}.btn.o{border:1px solid currentColor}
+.btn.c{background:var(--clay);color:#fff}
+
+.hero{position:relative;height:100svh;min-height:640px;color:#fff;overflow:hidden;background:var(--dusk)}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 58%;transform:scale(1.06);animation:z 14s ease-out forwards}
+@keyframes z{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,18,42,.55),rgba(23,18,42,0) 35%,rgba(23,18,42,0) 60%,rgba(23,18,42,.35))}
+.top{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:24px clamp(20px,5vw,70px)}
+.top b{font-family:'Bodoni Moda',serif;font-weight:500;font-size:24px;font-style:italic}
+.top a{text-decoration:none;font-weight:500}
+.hc{position:absolute;z-index:3;left:clamp(20px,5vw,70px);right:clamp(20px,5vw,70px);top:20vh}
+.hc h1{font-size:clamp(58px,8.6vw,150px);max-width:12ch;text-shadow:0 2px 40px rgba(23,18,42,.35)}
+.hc h1 i{display:block}
+.hc p{max-width:40ch;margin:24px 0 30px;font-size:19px;text-shadow:0 1px 18px rgba(23,18,42,.7)}
+.hc .row{display:flex;gap:12px;flex-wrap:wrap}
+.spill{position:relative;height:clamp(110px,16vh,170px);background:var(--dusk);overflow:hidden}
+.spill canvas{position:absolute;inset:0;width:100%;height:100%}
+
+.bids{background:var(--dusk);color:var(--sand);padding:clamp(70px,9vw,130px) clamp(20px,6vw,90px) clamp(90px,11vw,150px);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(30px,6vw,100px)}
+.bids h2{font-size:clamp(46px,5.4vw,88px)}
+.bids h2 em{color:var(--water)}
+.bids .l p{margin-top:24px;color:#c9bfd8;max-width:40ch}
+.ledger{list-style:none;border-top:1px solid rgba(241,231,218,.25);counter-reset:b}
+.ledger li{display:grid;grid-template-columns:46px 1fr auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(241,231,218,.14);color:#9d93ad;font-size:16px;counter-increment:b}
+.ledger li:before{content:"Bid " counter(b);font-size:13px;grid-column:1}
+.ledger li span{position:relative}
+.ledger li span:after{content:"";position:absolute;left:0;top:55%;height:1.5px;width:0;background:var(--clay);transition:width .7s ease}
+.ledger.go li:not(.win) span:after{width:100%}
+.ledger li:nth-child(2) span:after{transition-delay:.15s}.ledger li:nth-child(3) span:after{transition-delay:.3s}.ledger li:nth-child(4) span:after{transition-delay:.45s}.ledger li:nth-child(5) span:after{transition-delay:.6s}.ledger li:nth-child(6) span:after{transition-delay:.75s}.ledger li:nth-child(7) span:after{transition-delay:.9s}
+.ledger li b{font-weight:500;font-size:14px}
+.ledger li.win{color:var(--sand);font-size:19px;padding:22px 0}
+.ledger li.win b{color:var(--water);font-size:15px}
+.ledger li.win span{font-family:'Bodoni Moda',serif;font-style:italic;font-size:24px}
+.bids blockquote{grid-column:1/-1;margin-top:20px;font-family:'Bodoni Moda',serif;font-size:clamp(22px,2vw,30px);line-height:1.35;max-width:46ch;color:var(--sand)}
+.bids cite{display:block;font:400 14px 'Instrument Sans';color:#9d93ad;margin-top:12px;font-style:normal}
+
+.uni{padding:clamp(110px,13vw,190px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.uni h2{font-size:clamp(60px,8vw,140px)}
+.uni h2 i{color:var(--clay)}
+.uni p{max-width:42ch;color:#4b4360}
+.uni blockquote{margin-top:26px;padding-top:22px;border-top:1px solid #d9cbb8;font-family:'Bodoni Moda',serif;font-size:22px;line-height:1.4}
+.uni cite{display:block;font:400 14px 'Instrument Sans';color:var(--muted);margin-top:10px;font-style:normal}
+.uni figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.uni figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+
+.work{padding:0 0 clamp(90px,10vw,140px)}
+.work .hd{padding:0 clamp(20px,6vw,90px) 40px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.work h2{font-size:clamp(44px,5vw,80px)}
+.work .hd p{color:var(--muted);max-width:34ch}
+.strip{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 clamp(20px,6vw,90px) 18px;scrollbar-width:thin}
+.strip figure{flex:0 0 auto;scroll-snap-align:start}
+.strip img{height:min(62vh,560px);width:auto;max-width:none;object-fit:cover}
+.strip figcaption{font-size:15px;margin-top:12px;color:var(--muted)}
+.strip figcaption b{color:var(--ink);font-weight:600;margin-right:8px}
+.insp{margin:70px clamp(20px,6vw,90px) 0;padding:34px 0;border-top:1px solid #d9cbb8;border-bottom:1px solid #d9cbb8;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.insp b{font-family:'Bodoni Moda',serif;font-size:clamp(60px,7vw,110px);line-height:.9;color:var(--clay);font-weight:400}
+.insp p{font-family:'Bodoni Moda',serif;font-size:clamp(22px,2vw,30px);line-height:1.35}
+.insp span{display:block;font:400 14px 'Instrument Sans';color:var(--muted);margin-top:8px}
+
+.end{position:relative;color:#fff;padding:clamp(120px,14vw,210px) clamp(20px,6vw,90px);overflow:hidden;background:var(--dusk)}
+.end .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.45}
+.end:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,18,42,.92),rgba(23,18,42,.4));z-index:1}
+.end>*:not(.bg){position:relative;z-index:2}
+.end h2{font-size:clamp(52px,7vw,120px);max-width:12ch}
+.end p{max-width:44ch;margin:22px 0 32px;color:#ddd3e8}
+.end .row{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--dusk);color:#8f86a2;font-size:14px;padding:22px clamp(20px,6vw,90px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.fade{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:860px){.bids,.uni{grid-template-columns:1fr}.insp{grid-template-columns:1fr}.strip img{height:48vh}.hc{top:16vh}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}.hero .bg{animation:none}}
+</style></head><body>
+<header class="hero">
+  <div class="bg" id="hbg"></div>
+  <div class="top"><b>Overflow Pools</b><a href="tel:+16027258418">(602) 725-8418</a></div>
+  <div class="hc"><h1 class="d"><i>Eight bids.</i> One owner who listened.</h1>
+    <p>Pool builds and remodels across Phoenix. We keep what is worth keeping, and build the rest so it lasts.</p>
+    <div class="row"><a class="btn w" href="#call">Get a free pool consult</a><a class="btn o" href="#work">See our pools</a></div></div>
+</header>
+<div class="spill" aria-hidden="true"><canvas id="spill"></canvas></div>
+
+<section class="bids">
+  <div class="l"><h2 class="d fade">Everyone else said <em>tear it out.</em></h2>
+    <p class="fade">One homeowner collected eight bids for a tired pool. Seven contractors wanted to demolish it and start over. Dane found a way to keep the shell, and saved them thousands.</p></div>
+  <ol class="ledger" id="ledger">
+    <li><span>Demolish and rebuild</span><b>$$$$</b></li>
+    <li><span>Full demo, new shell</span><b>$$$$</b></li>
+    <li><span>Demolish and rebuild</span><b>$$$$</b></li>
+    <li><span>Tear out, start over</span><b>$$$$$</b></li>
+    <li><span>Full demo, new shell</span><b>$$$$</b></li>
+    <li><span>Demolish and rebuild</span><b>$$$$</b></li>
+    <li><span>Tear out, start over</span><b>$$$$</b></li>
+    <li class="win"><span>Overflow Pools: keep the shell, fix it properly</span><b>Saved thousands</b></li>
+  </ol>
+  <blockquote class="fade">“When other contractors wanted to demo my entire pool and start over, Dane made great recommendations that did not involve a complete demo, saving me thousands of dollars.”<cite>Google review, 5 stars</cite></blockquote>
+</section>
+
+<section class="uni">
+  <div><h2 class="d fade">The <i>unicorn</i> stays.</h2>
+  <p class="fade">One family had a unicorn on their back wall, painted twelve years earlier by their artist mother. A bigger company would have painted over it. We built the new pool around it and made it the centrepiece.</p>
+  <blockquote class="fade">“Our pool is unique and one of a kind, not cookie cutter like a bigger company might put out.”<cite>Google review</cite></blockquote></div>
+  <figure class="fade"><img data-src="IMG/5.jpg" alt="Pool with natural stone rock wall waterfall" loading="lazy"><figcaption>No two Overflow pools look the same.</figcaption></figure>
+</section>
+
+<section class="work" id="work">
+  <div class="hd"><h2 class="d fade">Recent pools, Phoenix</h2><p class="fade">Scroll sideways through a few recent builds.</p></div>
+  <div class="strip" tabindex="0" aria-label="Recent pools">
+    <figure><img data-src="IMG/1.jpg" alt="Freeform pool with lit waterfall at dusk" loading="lazy"><figcaption><b>Dusk</b>Freeform pool with lit rock waterfall</figcaption></figure>
+    <figure><img data-src="IMG/4.jpg" alt="Long lap-style pool beside modern patio" loading="lazy"><figcaption><b>Modern</b>Long pool with a covered patio</figcaption></figure>
+    <figure><img data-src="IMG/3.jpg" alt="Pool with stone deck and water feature" loading="lazy"><figcaption><b>Natural</b>Stone deck and rock feature</figcaption></figure>
+    <figure><img data-src="IMG/6.jpg" alt="Outdoor kitchen pavilion next to pool" loading="lazy"><figcaption><b>Outdoor living</b>Pavilion and kitchen</figcaption></figure>
+  </div>
+  <div class="insp fade"><b>Best</b><p>“The city inspector praised the shotcrete work as some of the best she had seen.”<span>From a Google review. The shell is the part you never see, so it is the part we never rush.</span></p></div>
+</section>
+
+<section class="end" id="call">
+  <div class="bg" id="ebg"></div>
+  <h2 class="d fade">Get the bid that saves you money.</h2>
+  <p class="fade">Before you let anyone demolish your pool, let Dane take a look. Free consult anywhere in the Phoenix area.</p>
+  <div class="row fade"><a class="btn c" href="tel:+16027258418">Call (602) 725-8418</a><a class="btn o" href="sms:+16027258418?&body=Hi%20Dane%2C%20could%20you%20take%20a%20look%20at%20my%20pool%3F">Text Dane a photo</a></div>
+</section>
+<footer><span>Overflow Pools, Phoenix AZ</span><span>Rated 5.0 on Google</span></footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/overflow-pools':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/overflow-pools';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+document.getElementById('hbg').style.backgroundImage=`url(${IMG}/0.jpg)`;document.getElementById('ebg').style.backgroundImage=`url(${IMG}/2.jpg)`;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* the overflow: water spilling off the hero edge */
+(()=>{const cv=document.getElementById('spill'),g=cv.getContext('2d');let W,H,cols=[];
+ const img=new Image();img.crossOrigin='anonymous';
+ function size(){const d=Math.min(2,devicePixelRatio);W=cv.width=cv.clientWidth*d;H=cv.height=cv.clientHeight*d}
+ size();addEventListener('resize',size);
+ img.onload=()=>{const c=document.createElement('canvas');c.width=200;c.height=1;const x=c.getContext('2d');x.drawImage(img,0,img.height*.86,img.width,img.height*.02,0,0,200,1);const d=x.getImageData(0,0,200,1).data;cols=[];for(let i=0;i<200;i++)cols.push([d[i*4],d[i*4+1],d[i*4+2]])};
+ img.src=IMG+'/0.jpg';
+ const N=260,S=[...Array(N)].map(()=>({x:Math.random(),w:.6+Math.random()*2.4,sp:.5+Math.random()*1.2,ph:Math.random()*10,a:.25+Math.random()*.5}));
+ const T0=performance.now();
+ (function f(){const t=(performance.now()-T0)/1000;g.fillStyle='#17122a';g.fillRect(0,0,W,H);
+  const lip=g.createLinearGradient(0,0,0,H);lip.addColorStop(0,'rgba(85,196,207,.55)');lip.addColorStop(.55,'rgba(85,196,207,.12)');lip.addColorStop(1,'rgba(23,18,42,0)');g.fillStyle=lip;g.fillRect(0,0,W,H);
+  for(const s of S){const c=cols.length?cols[Math.floor(s.x*199)]:[90,190,205];const x=s.x*W+Math.sin(t*.7+s.ph)*2;
+   const off=reduce?0:((t*s.sp*H*.9+s.ph*90)%(H*1.6))-H*.3;const gr=g.createLinearGradient(0,off-H*.5,0,off+H*.25);
+   gr.addColorStop(0,`rgba(${c[0]},${c[1]},${c[2]},0)`);gr.addColorStop(.75,`rgba(${Math.min(255,c[0]+60)},${Math.min(255,c[1]+60)},${Math.min(255,c[2]+60)},${s.a})`);gr.addColorStop(1,`rgba(255,255,255,0)`);
+   g.fillStyle=gr;g.fillRect(x,0,s.w*(W/1440),H)}
+  const mist=g.createLinearGradient(0,H*.6,0,H);mist.addColorStop(0,'rgba(23,18,42,0)');mist.addColorStop(1,'rgba(23,18,42,1)');g.fillStyle=mist;g.fillRect(0,H*.6,W,H*.4);
+  g.fillStyle='rgba(255,255,255,.5)';g.fillRect(0,0,W,Math.max(1,H*.012));
+  requestAnimationFrame(f)})();})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.id==='ledger'&&setTimeout(()=>e.target.classList.add('go'),300);io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.fade,#ledger').forEach(el=>io.observe(el));
+</script></body></html>
