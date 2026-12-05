@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gladiate Air Conditioning & Heating | AC repair in Phoenix</title>
+<meta name="description" content="AC repair across Phoenix, even in the middle of the night. Owner-run, never upsold. 4.9 from 176 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--night:#080c1f;--night2:#111836;--red:#ff3b3b;--moon:#eef1ff;--ink:#0d1226;--muted:#64708f;--paper:#f4f5fa}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Red Hat Display',sans-serif;font-size:18px;line-height:1.55;background:var(--paper);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.d{font-weight:900;letter-spacing:-.035em;line-height:.92}
+.mono{font-family:'Red Hat Mono',monospace}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn{display:inline-block;padding:15px 24px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.r{background:var(--red);color:#fff}.btn.o{border:2px solid currentColor}.btn.w{background:#fff;color:var(--ink)}
+
+.hero{position:relative;min-height:100svh;background:var(--night);color:var(--moon);overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:30px;padding:110px clamp(20px,5vw,72px) 60px}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 30%;filter:brightness(.42) saturate(.55) contrast(1.15) hue-rotate(-12deg)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,12,31,.94) 0%,rgba(8,12,31,.7) 50%,rgba(8,12,31,.55) 100%),radial-gradient(circle at 78% 50%,rgba(70,90,200,.25),transparent 60%);mix-blend-mode:normal}
+.hero>*:not(.bg){position:relative;z-index:2}
+.top{position:absolute!important;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,72px)}
+.top b{font-weight:900;font-size:21px;letter-spacing:-.02em}
+.top a{text-decoration:none;font-weight:700}
+.hero h1{font-size:clamp(58px,8vw,132px)}
+.hero h1 span{display:block;color:var(--red)}
+.hero p{margin:22px 0 28px;max-width:40ch;color:#c4cbe6;font-size:19px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.clockw{display:grid;place-items:center}
+.clock{position:relative;width:min(440px,78vw);aspect-ratio:1}
+.clock svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.clock .tr{fill:none;stroke:rgba(238,241,255,.12);stroke-width:6}
+.clock .pr{fill:none;stroke:var(--red);stroke-width:6;stroke-linecap:round}
+.clock .in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.clock .t{font:500 clamp(64px,8vw,110px)/1 'Red Hat Mono';letter-spacing:-.04em}
+.clock .t small{font-size:.28em;margin-left:6px;letter-spacing:0}
+.clock .s{margin-top:10px;font-size:17px;color:#c4cbe6;min-height:1.6em}
+.clock .s b{color:#fff}
+
+.owner{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.owner h2{font-size:clamp(42px,5vw,80px)}
+.owner p{margin-top:18px;max-width:42ch;color:var(--muted)}
+.owner blockquote{font-size:clamp(24px,2.3vw,34px);line-height:1.3;font-weight:500;letter-spacing:-.01em}
+.owner cite{display:block;font-size:14px;color:var(--muted);margin-top:12px;font-style:normal}
+.log{margin-top:36px;border-left:2px solid #d6d9e6;padding-left:20px}
+.log div{position:relative;padding:10px 0}
+.log div:before{content:"";position:absolute;left:-27px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.log .mono{font-size:15px;color:var(--muted);margin-right:10px}
+
+.attic{background:var(--night2);color:var(--moon);display:grid;grid-template-columns:1fr 1.1fr}
+.attic .t{padding:clamp(80px,9vw,130px) clamp(20px,6vw,90px);display:flex;flex-direction:column;justify-content:center}
+.attic h2{font-size:clamp(46px,5.6vw,92px)}
+.attic h2 span{color:var(--red)}
+.attic p{margin-top:18px;color:#b9c1de;max-width:40ch}
+.attic blockquote{margin-top:24px;font-size:20px}
+.attic cite{display:block;font-size:14px;color:#8a93b6;margin-top:8px;font-style:normal}
+.attic .pic{position:relative;min-height:70vh}
+.attic .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.attic .temp{position:absolute;left:24px;top:24px;background:rgba(8,12,31,.8);padding:10px 16px;border-radius:12px;font:500 34px 'Red Hat Mono';color:#ffb3a3}
+.attic .temp small{display:block;font:500 13px 'Red Hat Display';color:#c4cbe6}
+
+.honest{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.honest .q{font-size:clamp(34px,4.6vw,76px);line-height:1.05;font-weight:900;letter-spacing:-.035em;max-width:20ch}
+.honest .q span{color:var(--red)}
+.honest .row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:40px;padding-top:26px;border-top:2px solid var(--ink)}
+.honest .sc{font:900 clamp(80px,9vw,140px)/.85 'Red Hat Display';letter-spacing:-.04em}
+.honest .sc small{display:block;font:500 16px 'Red Hat Display';letter-spacing:0;color:var(--muted);margin-top:8px}
+.honest blockquote{font-size:22px;max-width:30ch}
+.honest cite{display:block;font-size:14px;color:var(--muted);margin-top:8px;font-style:normal}
+.tm{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-top:50px}
+.tm img{width:100%;height:380px;object-fit:cover;border-radius:16px}
+
+.end{background:var(--night);color:var(--moon);padding:clamp(110px,13vw,180px) clamp(20px,6vw,90px);position:relative;overflow:hidden}
+.end:before{content:"";position:absolute;right:-10vw;top:-20vw;width:50vw;height:50vw;border-radius:50%;background:radial-gradient(circle,rgba(238,241,255,.16),transparent 65%)}
+.end h2{font-size:clamp(56px,8vw,140px);max-width:11ch;position:relative}
+.end p{margin:22px 0 30px;max-width:42ch;color:#c4cbe6;position:relative}
+.end .row{display:flex;gap:12px;flex-wrap:wrap;position:relative}
+footer{background:var(--night);color:#7a84a8;font-size:14px;padding:22px clamp(20px,6vw,90px);border-top:1px solid rgba(238,241,255,.08)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:900px){.hero,.owner,.attic{grid-template-columns:1fr}.attic .pic{min-height:50vh}.tm{grid-template-columns:1fr}.tm img{height:240px}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}}
+</style></head><body>
+<header class="hero">
+  <div class="bg" id="hbg"></div>
+  <div class="top"><b>Gladiate Air</b><a href="tel:+16232494536">(623) 249-4536</a></div>
+  <div><h1 class="d">Out at midnight. <span>Fixed within the hour.</span></h1>
+    <p>AC and heating repair across Phoenix. When the AC quits in the middle of the night, we pick up.</p>
+    <div class="row"><a class="btn r" href="tel:+16232494536">Call (623) 249-4536</a><a class="btn o" href="#story">How that night went</a></div></div>
+  <div class="clockw" aria-hidden="true"><div class="clock"><svg viewBox="0 0 100 100"><circle class="tr" cx="50" cy="50" r="46"/><circle class="pr" id="pr" cx="50" cy="50" r="46" pathLength="100" stroke-dasharray="0 100"/></svg>
+    <div class="in"><div class="t" id="ct">12:00<small>AM</small></div><div class="s" id="cs">AC goes out. Tomorrow: 100°+</div></div></div></div>
+</header>
+
+<section class="owner" id="story">
+  <div><h2 class="d fade">Chosen at midnight. Fixed within the hour.</h2>
+    <p class="fade">One homeowner chose Gladiate in the middle of the night for a simple reason: they could see an owner personally replying to every review.</p>
+    <div class="log fade"><div><span class="mono">12:00 AM</span>AC goes out, heat on the way</div><div><span class="mono">Minutes later</span>They call Gladiate</div><div><span class="mono">Within the hour</span>Fixed. Back to sleep.</div></div></div>
+  <blockquote class="fade">“My AC had gone out in the middle of the night with temperatures expecting to be 100+. I noticed one of the owners was the one responding to reviews. The problem was fixed within the hour.”<cite>Google review, 5 stars</cite></blockquote>
+</section>
+
+<section class="attic">
+  <div class="t"><h2 class="d fade">105° outside. <span>Hotter in the attic.</span></h2>
+    <p class="fade">Rusted drain pans, failing parts, tight crawl spaces in July. We do the jobs other companies try to put off.</p>
+    <blockquote class="fade">“He worked in the attic at 105 degrees outside to replace a rusted drain pan.”<cite>Google review</cite></blockquote></div>
+  <div class="pic"><img data-src="IMG/4.jpg" alt="Gladiate technician working on an AC unit" loading="lazy"><div class="temp">105°F<small>outside, that day</small></div></div>
+</section>
+
+<section class="honest">
+  <p class="q fade">“They've never once tried to upsell us or recommend unnecessary repairs, <span>just honest, knowledgeable service.</span>”</p>
+  <div class="row"><div class="sc fade">4.9<small>from 176 Google reviews</small></div><blockquote class="fade">“Let's just say we found our HVAC guy and company!”<cite>Google review</cite></blockquote></div>
+  <div class="tm"><img class="fade" data-src="IMG/1.jpg" alt="The Gladiate Air team in front of their van" loading="lazy"><img class="fade" data-src="IMG/2.jpg" alt="Smart thermostat on a wall" loading="lazy"></div>
+</section>
+
+<section class="end" id="call">
+  <h2 class="d fade">AC out tonight?</h2>
+  <p class="fade">Call Gladiate. You'll talk to people who answer, show up and fix it, without the upsell.</p>
+  <div class="row fade"><a class="btn r" href="tel:+16232494536">Call (623) 249-4536</a><a class="btn o" href="sms:+16232494536?&body=Hi%20Gladiate%2C%20my%20AC%20just%20stopped%20working.">Text us</a></div>
+</section>
+<footer>Gladiate Air Conditioning &amp; Heating, Phoenix AZ</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/gladiate-air':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/gladiate-air';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+document.getElementById('hbg').style.backgroundImage=`url(${IMG}/1.jpg)`;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ct=document.getElementById('ct'),cs=document.getElementById('cs'),pr=document.getElementById('pr');
+const S=[[0,'AC goes out. Tomorrow: <b>100°+</b>'],[6,'<b>Calls Gladiate.</b>'],[20,'Tech on the way.'],[38,'Diagnosed and repairing.'],[56,'<b>Fixed.</b> Cool air back on.']];
+const T0=performance.now();let shownMsg='';
+(function f(){const t=(performance.now()-T0)/1000;const m=reduce?56:Math.min(56,Math.max(0,(t-.8)*7));pr.setAttribute('stroke-dasharray',`${m/60*100} 100`);ct.innerHTML=`12:${String(Math.floor(m)).padStart(2,'0')}<small>AM</small>`;
+ let msg=S[0][1];for(const s of S)if(m>=s[0])msg=s[1];if(msg!==shownMsg){cs.innerHTML=msg;shownMsg=msg}requestAnimationFrame(f)})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script></body></html>
