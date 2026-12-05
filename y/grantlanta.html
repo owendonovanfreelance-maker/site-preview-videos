@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grantlanta Lawn | Landscaping and lawn care in Atlanta</title>
+<meta name="description" content="Landscaping, cleanups, mulch and lawn care across Atlanta. Same-day callouts. 4.6 stars from 193 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#12301b;--grass:#3f7a2a;--chalk:#f6f4ec;--gold:#f2c14e;--ink:#15221a;--muted:#5d6b60}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Familjen Grotesk',sans-serif;font-size:18px;line-height:1.55;background:var(--chalk);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.d{font-weight:700;letter-spacing:-.035em;line-height:.9}
+.q{font-family:'Newsreader',serif;font-style:italic;font-weight:400}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn{display:inline-block;padding:16px 26px;border-radius:12px;font-weight:600;text-decoration:none;font-size:17px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.g{background:var(--gold);color:var(--deep)}.btn.w{background:var(--chalk);color:var(--deep)}.btn.o{border:2px solid currentColor}
+
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:var(--grass);color:#fff;touch-action:pan-y}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.top{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font-weight:700;font-size:22px;letter-spacing:-.02em}
+.top a{text-decoration:none;font-weight:600;background:rgba(18,48,27,.55);padding:10px 16px;border-radius:10px;backdrop-filter:blur(6px)}
+.hb{position:absolute;z-index:3;left:clamp(20px,5vw,64px);bottom:clamp(24px,6vh,56px);right:clamp(20px,5vw,64px);display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;pointer-events:none}
+.hb>*{pointer-events:auto}
+.hb .card{background:rgba(18,48,27,.78);backdrop-filter:blur(10px);padding:20px 22px;border-radius:16px;max-width:430px}
+.hb .card p{margin-bottom:16px}
+.hb .tip{background:rgba(246,244,236,.9);color:var(--deep);padding:9px 14px;border-radius:999px;font-size:14px;font-weight:500}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+.week{padding:clamp(90px,11vw,150px) clamp(20px,6vw,90px)}
+.week h2{font-size:clamp(50px,6.4vw,104px);max-width:13ch}
+.week>p{max-width:50ch;margin:22px 0 54px;color:var(--muted)}
+.cal{display:grid;grid-template-columns:repeat(5,1fr);border:2px solid var(--ink);border-radius:18px;overflow:hidden}
+.cal div{padding:18px 18px 60px;border-right:1px solid #d8d5c8;min-height:220px;position:relative;color:#a19f93}
+.cal div:last-child{border-right:0}
+.cal b{display:block;font-weight:600;color:var(--ink);margin-bottom:6px}
+.cal .fri{background:var(--deep);color:#d7e6d2}
+.cal .fri b{color:var(--gold)}
+.cal .fri .ev{margin-top:14px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.1);font-size:15px;color:#fff;opacity:0;transform:translateY(10px);transition:all .6s cubic-bezier(.2,.8,.2,1)}
+.cal .fri .ev+.ev{background:var(--gold);color:var(--deep);font-weight:600;transition-delay:.7s}
+.cal.go .fri .ev{opacity:1;transform:none}
+.cal .ev small{display:block;font-weight:400;opacity:.75;font-size:13px}
+
+.fairy{display:grid;grid-template-columns:1fr 1fr;min-height:90vh;background:var(--deep);color:var(--chalk)}
+.fairy .t{padding:clamp(70px,9vw,130px) clamp(20px,6vw,90px);display:flex;flex-direction:column;justify-content:center}
+.fairy blockquote{font-size:clamp(30px,3.2vw,52px);line-height:1.15}
+.fairy blockquote em{color:var(--gold);font-style:italic}
+.fairy cite{display:block;font-style:normal;margin-top:24px;color:#a8c1a0;font-size:15px}
+.fairy p{margin-top:40px;color:#c7d8c1;max-width:42ch}
+.fairy figure{position:relative;overflow:hidden}
+.fairy img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.yards{padding:clamp(90px,11vw,150px) clamp(20px,6vw,90px)}
+.yards .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.yards h2{font-size:clamp(46px,5.4vw,88px)}
+.yards .hd p{color:var(--muted);max-width:36ch}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(140px,16vw,240px);gap:14px}
+.grid figure{border-radius:14px;overflow:hidden;position:relative}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.grid figure:hover img{transform:scale(1.05)}
+.grid figcaption{position:absolute;left:12px;bottom:12px;background:rgba(246,244,236,.92);color:var(--deep);font-size:14px;font-weight:500;padding:6px 10px;border-radius:8px}
+.g1{grid-column:span 3;grid-row:span 2}.g2{grid-column:span 3}.g3{grid-column:span 2}.g4{grid-column:span 1}.g5{grid-column:span 2}.g6{grid-column:span 4}
+
+.trust{padding:0 clamp(20px,6vw,90px) clamp(90px,11vw,150px);display:grid;grid-template-columns:auto 1fr 1fr;gap:clamp(24px,4vw,60px);align-items:start}
+.trust .big{font-size:clamp(90px,11vw,170px);line-height:.8;color:var(--grass)}
+.trust .big small{display:block;font-size:17px;letter-spacing:0;color:var(--muted);margin-top:14px;font-weight:500;line-height:1.4}
+.trust blockquote{font-size:clamp(22px,1.9vw,28px);line-height:1.3;border-top:2px solid var(--ink);padding-top:18px}
+.trust cite{display:block;font:400 15px 'Familjen Grotesk';color:var(--muted);margin-top:12px;font-style:normal}
+
+.end{background:var(--grass);color:#fff;padding:clamp(100px,12vw,170px) clamp(20px,6vw,90px);position:relative;overflow:hidden}
+.end:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 120px,rgba(0,0,0,.06) 120px 240px)}
+.end>*{position:relative}
+.end h2{font-size:clamp(56px,8vw,140px);max-width:11ch}
+.end p{margin:22px 0 32px;max-width:42ch;color:#e6f0e0}
+.end .row{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--deep);color:#a8c1a0;font-size:14px;padding:22px clamp(20px,6vw,90px)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:860px){.cal{grid-template-columns:1fr}.cal div{min-height:auto;padding:14px 16px;border-right:0;border-bottom:1px solid #d8d5c8}.cal div:not(.fri){display:flex;gap:10px}
+.fairy{grid-template-columns:1fr}.fairy figure{height:60vh}.grid{grid-template-columns:1fr 1fr}.grid figure{grid-column:span 1!important;grid-row:span 1!important}.trust{grid-template-columns:1fr}.hb .tip{display:none}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}}
+</style></head><body>
+<h1 class="sr">Grantlanta Lawn. Called Friday, done by Friday. Landscaping and lawn care across Atlanta.</h1>
+<header class="hero" id="hero"><canvas id="lawn" aria-hidden="true"></canvas>
+  <div class="top"><b>Grantlanta Lawn</b><a href="tel:+16787731617">(678) 773-1617</a></div>
+  <div class="hb"><div class="card"><p>Cleanups, mulch, planting, paths and lawn care across Atlanta. Most calls get a visit the same day.</p><a class="btn g" href="#book">Get a quote today</a></div>
+  <span class="tip">Drag across the lawn to mow it</span></div>
+</header>
+
+<section class="week">
+  <h2 class="d fade">You call in the morning. It's done by the afternoon.</h2>
+  <p class="fade">One homeowner called on a Friday about clearing the yard and mulching the beds. The crew came out the same day and finished it.</p>
+  <div class="cal" id="cal" aria-label="A week with the Friday call and Friday finish">
+    <div><b>Monday</b></div><div><b>Tuesday</b></div><div><b>Wednesday</b></div><div><b>Thursday</b></div>
+    <div class="fri"><b>Friday</b><div class="ev">You call Grantlanta<small>Yard cleared, beds mulched</small></div><div class="ev">Done, same day<small>Crew in, crew out, tidy</small></div></div>
+  </div>
+</section>
+
+<section class="fairy">
+  <div class="t"><blockquote class="q fade">“They came out the same day. Even put back my <em>daughter's fairy garden.</em>”</blockquote><cite class="fade">Google review, 5 stars</cite>
+  <p class="fade">Nobody asked them to. That's the kind of crew you want in your yard: the one that notices the small things that matter to your family.</p></div>
+  <figure><img data-src="IMG/6.jpg" alt="Freshly edged lawn and beds beside a driveway" loading="lazy"></figure>
+</section>
+
+<section class="yards">
+  <div class="hd"><h2 class="d fade">Recent yards</h2><p class="fade">From overgrown to sorted, across Atlanta and the suburbs.</p></div>
+  <div class="grid">
+    <figure class="g1 fade"><img data-src="IMG/1.jpg" alt="Lawn cleared and restored" loading="lazy"><figcaption>Lawn rescue</figcaption></figure>
+    <figure class="g2 fade"><img data-src="IMG/2.jpg" alt="Front beds cleared before mulch" loading="lazy"><figcaption>Bed cleanup</figcaption></figure>
+    <figure class="g3 fade"><img data-src="IMG/4.jpg" alt="Planted slope with stone edging" loading="lazy"><figcaption>Planting</figcaption></figure>
+    <figure class="g4 fade"><img data-src="IMG/5.jpg" alt="Crew member with mower" loading="lazy"><figcaption>Mowing</figcaption></figure>
+    <figure class="g5 fade"><img data-src="IMG/3.jpg" alt="Driveway edge with fresh landscaping" loading="lazy"><figcaption>Edging</figcaption></figure>
+    <figure class="g6 fade"><img data-src="IMG/0.jpg" alt="The Grantlanta Lawn team" loading="lazy"><figcaption>The Grantlanta crew</figcaption></figure>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="big d fade">4.6<small>from 193 Google reviews, including builders who've used us from day one.</small></div>
+  <blockquote class="q fade">“I'm a homebuilder and have been using Grantlanta since the very beginning. They always come through and get it done right.”<cite>Google review</cite></blockquote>
+  <blockquote class="q fade">“The delivery driver nicked our gate but Grant offered to repair it and ordered a replacement part for the fix. That's top notch.”<cite>Google review</cite></blockquote>
+</section>
+
+<section class="end" id="book">
+  <h2 class="d fade">Call today. Sorted today.</h2>
+  <p class="fade">Tell us what the yard needs. We'll give you a price on the phone and, most days, get a crew out the same day.</p>
+  <div class="row fade"><a class="btn w" href="tel:+16787731617">Call (678) 773-1617</a><a class="btn o" href="sms:+16787731617?&body=Hi%20Grantlanta%2C%20can%20you%20quote%20my%20yard%3F">Text a photo of your yard</a></div>
+</section>
+<footer>Grantlanta Lawn, Atlanta GA</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/grantlanta-lawn':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/grantlanta-lawn';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+(async()=>{
+ try{await document.fonts.load('700 120px "Familjen Grotesk"')}catch(e){}
+ const cv=document.getElementById('lawn'),g=cv.getContext('2d'),hero=document.getElementById('hero');
+ let W,H,dpr,base,bend,bg,tx,tg;
+ function build(){dpr=Math.min(1.5,devicePixelRatio);W=cv.width=Math.round(cv.clientWidth*dpr);H=cv.height=Math.round(cv.clientHeight*dpr);
+  base=document.createElement('canvas');base.width=W;base.height=H;const b=base.getContext('2d');
+  b.fillStyle='#2f5f22';b.fillRect(0,0,W,H);
+  for(let i=0;i<W*H/38;i++){const x=Math.random()*W,y=Math.random()*H,l=(5+Math.random()*9)*dpr,a=(Math.random()-.5)*.6;const L=20+Math.random()*20,S=32+Math.random()*22;b.strokeStyle=`hsl(${88+Math.random()*20},${S}%,${L}%)`;b.lineWidth=(.8+Math.random()*1.2)*dpr;b.beginPath();b.moveTo(x,y);b.lineTo(x+Math.sin(a)*l,y-Math.cos(a)*l);b.stroke()}
+  bend=document.createElement('canvas');bend.width=W;bend.height=H;bg=bend.getContext('2d');bg.fillStyle='rgb(128,128,128)';bg.fillRect(0,0,W,H);
+  // mowed headline
+  tx=document.createElement('canvas');tx.width=W;tx.height=H;tg=tx.getContext('2d');
+  const mob=W/dpr<760,fs=(mob?W*.16:W*.105);tg.font=`700 ${fs}px "Familjen Grotesk"`;tg.textBaseline='alphabetic';
+  const lines=mob?['Called','Friday.','Done by','Friday.']:['Called Friday.','Done by Friday.'];let y=H*(mob?.27:.36);
+  for(const l of lines){tg.fillStyle='rgb(250,250,250)';tg.fillText(l,W*.055,y);y+=fs*.98}
+ }
+ build();let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,200)});
+ function stamp(x0,y0,x1,y1,dir,w){const steps=Math.max(1,Math.ceil(Math.hypot(x1-x0,y1-y0)/(w*.25)));bg.fillStyle=dir>0?'rgba(182,182,182,.35)':'rgba(92,92,92,.35)';
+  for(let k=0;k<=steps;k++){const x=x0+(x1-x0)*k/steps,y=y0+(y1-y0)*k/steps;bg.fillRect(x-w/2,y-w/2,w,w)}}
+ // auto mower: stripes behind the headline on load
+ const M={x:-80,y:0,row:0,dir:1,on:!reduce};const RW=()=>Math.round(H/7);
+ let drag=null;
+ hero.addEventListener('pointerdown',e=>{if(e.target.closest('a'))return;const r=cv.getBoundingClientRect();drag=[(e.clientX-r.left)*dpr,(e.clientY-r.top)*dpr]});
+ addEventListener('pointerup',()=>drag=null);
+ hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();const p=[(e.clientX-r.left)*dpr,(e.clientY-r.top)*dpr];
+   if(drag||e.pointerType==='mouse'){const prev=drag||p;if(drag){stamp(prev[0],prev[1],p[0],p[1],Math.sign(p[0]-prev[0])||1,70*dpr);drag=p}}});
+ const T0=performance.now();let last=T0;
+ (function f(now){requestAnimationFrame(f);const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(M.on){const sp=W*.55*dt;const ny=M.row*RW()+RW()/2;const nx=M.x+sp*M.dir;stamp(M.x,ny,nx,ny,M.dir,RW()*.98);M.x=nx;
+    if((M.dir>0&&M.x>W+80)||(M.dir<0&&M.x<-80)){M.row++;M.dir*=-1;if(M.row>=7)M.on=false}}
+  g.drawImage(base,0,0);g.globalCompositeOperation='overlay';g.drawImage(bend,0,0);g.drawImage(tx,0,0);g.drawImage(tx,0,0);g.globalCompositeOperation='source-over';
+  
+  const vg=g.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,H*1.1);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(10,30,10,.45)');g.fillStyle=vg;g.fillRect(0,0,W,H);
+ })(T0);
+})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.id==='cal'&&setTimeout(()=>e.target.classList.add('go'),300);io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.fade,#cal').forEach(el=>io.observe(el));
+</script></body></html>
