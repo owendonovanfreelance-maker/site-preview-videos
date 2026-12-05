@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cool Zone Air Conditioning & Heating | Honest AC service in Phoenix</title>
+<meta name="description" content="Honest AC repair and maintenance across the Valley, often a fraction of the big companies' price. 4.9 from 642 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#06283a;--deep2:#0b3a52;--ice:#e9fbff;--coral:#ff7a59;--frost:#9fe9ff;--ink:#082233;--muted:#557080}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Urbanist',sans-serif;font-size:19px;line-height:1.5;background:var(--ice);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.d{font-weight:900;letter-spacing:-.04em;line-height:.92}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn{display:inline-block;padding:15px 26px;border-radius:14px;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.c{background:var(--coral);color:#fff}.btn.o{border:2px solid currentColor}.btn.f{background:var(--frost);color:var(--deep)}
+
+.hero{position:relative;height:100svh;min-height:640px;background:var(--deep);color:#fff;overflow:hidden}
+.hero .unit{position:absolute;right:0;top:0;bottom:0;width:46%;background-size:cover;background-position:center;filter:saturate(.8) brightness(.85)}
+.hero .unit:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep) 0%,rgba(6,40,58,.2) 45%,rgba(6,40,58,.1))}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.top{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font-weight:900;font-size:22px;letter-spacing:-.03em}.top b span{color:var(--frost)}
+.top a{text-decoration:none;font-weight:700}
+.hc{position:absolute;z-index:2;left:clamp(20px,5vw,64px);top:50%;transform:translateY(-48%);max-width:700px}
+.hc h1{font-size:clamp(60px,8.6vw,146px)}
+.hc h1 span{display:block;color:var(--frost)}
+.hc p{margin:24px 0 28px;max-width:40ch;color:#c7e3ee}
+.hc .row{display:flex;gap:12px;flex-wrap:wrap}
+.hint{position:absolute;z-index:2;right:clamp(20px,4vw,56px);bottom:clamp(20px,4vh,40px);font-size:14px;background:rgba(6,40,58,.6);padding:8px 14px;border-radius:999px;color:#c7e3ee}
+
+.zero{padding:clamp(100px,12vw,170px) clamp(20px,6vw,90px);display:grid;grid-template-columns:auto 1fr;gap:clamp(30px,6vw,110px);align-items:center}
+.zero .big{font-size:clamp(130px,20vw,320px);line-height:.8;color:var(--coral);font-weight:900;letter-spacing:-.06em}
+.zero .big small{display:block;font-size:18px;letter-spacing:0;color:var(--muted);font-weight:600;margin-top:16px}
+.zero h2{font-size:clamp(36px,3.8vw,60px)}
+.zero blockquote{margin-top:24px;font-size:clamp(21px,1.8vw,26px);line-height:1.4}
+.zero cite{display:block;font-size:15px;color:var(--muted);margin-top:10px;font-style:normal}
+
+.third{background:var(--deep);color:#fff;padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.third h2{font-size:clamp(46px,5.6vw,92px);max-width:14ch}
+.bars{margin:56px 0 40px;display:grid;gap:22px;max-width:980px}
+.bars .l{display:flex;justify-content:space-between;margin-bottom:10px;font-weight:600}
+.bars .l span:last-child{color:#9cc0cf;font-weight:500}
+.bars .b{height:56px;border-radius:12px;background:rgba(255,255,255,.08);overflow:hidden}
+.bars .b i{display:block;height:100%;width:0;border-radius:12px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bars .them i{background:#3d6a80}.bars .us i{background:var(--frost)}
+.bars.go .them i{width:100%}.bars.go .us i{width:34%;transition-delay:.5s}
+.third blockquote{font-size:clamp(21px,1.8vw,26px);max-width:44ch}
+.third cite{display:block;font-size:15px;color:#9cc0cf;margin-top:10px;font-style:normal}
+
+.fast{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.fast h2{font-size:clamp(48px,6vw,100px)}
+.fast p{margin-top:18px;color:var(--muted);max-width:40ch}
+.fast .times{display:flex;align-items:center;gap:18px;margin-top:34px;font-weight:800;font-size:clamp(34px,3.6vw,56px);letter-spacing:-.03em}
+.fast .times i{flex:1;height:3px;background:linear-gradient(90deg,var(--ink),var(--coral));border-radius:2px;max-width:200px}
+.fast .times small{display:block;font-size:14px;letter-spacing:0;color:var(--muted);font-weight:600}
+.fast img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+
+.person{padding:0 clamp(20px,6vw,90px) clamp(100px,12vw,160px)}
+.person .ph{position:relative;border-radius:26px;overflow:hidden}
+.person .ph img{width:100%;height:min(76vh,640px);object-fit:cover}
+.person .ph .cap{position:absolute;left:0;right:0;bottom:0;padding:clamp(24px,4vw,56px);background:linear-gradient(0deg,rgba(6,40,58,.92),rgba(6,40,58,0));color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.person blockquote{font-size:clamp(30px,3.6vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.05;max-width:18ch}
+.person .sc{text-align:right;font-weight:900;font-size:clamp(70px,8vw,120px);line-height:.85;color:var(--frost);letter-spacing:-.04em}
+.person .sc small{display:block;font-size:16px;letter-spacing:0;color:#c7e3ee;font-weight:600;margin-top:8px}
+
+.end{background:var(--coral);color:#fff;padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.end h2{font-size:clamp(56px,8vw,138px);max-width:12ch}
+.end p{margin:22px 0 30px;max-width:42ch}
+.end .row{display:flex;gap:12px;flex-wrap:wrap}
+.end .btn.w{background:#fff;color:var(--deep)}
+footer{background:var(--deep);color:#8db0bf;font-size:14px;padding:22px clamp(20px,6vw,90px)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:900px){.hero .unit{width:100%;opacity:.35}.zero,.fast{grid-template-columns:1fr}.person .sc{text-align:left}.hint{display:none}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}}
+</style></head><body>
+<header class="hero" id="hero">
+  <div class="unit" id="unit"></div><canvas id="air" aria-hidden="true"></canvas>
+  <div class="top"><b>Cool <span>Zone</span></b><a href="tel:+16232500012">(623) 250-0012</a></div>
+  <div class="hc"><h1 class="d">He could have charged me. <span>He didn't.</span></h1>
+    <p>AC repair, maintenance and new systems across the Valley, from techs who treat you like a person, not a number.</p>
+    <div class="row"><a class="btn c" href="#call">Book a service visit</a><a class="btn o" href="tel:+16232500012">Call now</a></div></div>
+  <span class="hint">Move your cursor through the airflow</span>
+</header>
+
+<section class="zero">
+  <div class="big fade">$0<small>charged for that visit</small></div>
+  <div><h2 class="d fade">The tech reminded them it was already paid for.</h2>
+    <blockquote class="fade">“I had completely forgotten I was entitled to a complimentary maintenance visit. Craig could have easily charged me, but instead he reminded me the service was already covered.”<cite>Google review, 5 stars</cite></blockquote></div>
+</section>
+
+<section class="third">
+  <h2 class="d fade">Same repair. About a third of the price.</h2>
+  <div class="bars" id="bars">
+    <div class="them"><div class="l"><span>Another well-known Valley company</span><span>Their quote</span></div><div class="b"><i></i></div></div>
+    <div class="us"><div class="l"><span>Cool Zone</span><span>Nearly 1/3 of it</span></div><div class="b"><i></i></div></div>
+  </div>
+  <blockquote class="fade">“The cost to do similar repairs compared to another well-known Valley company was nearly 1/3rd the price!”<cite>Google review</cite></blockquote>
+</section>
+
+<section class="fast">
+  <div><h2 class="d fade">Called at 12:30. Here just after 1.</h2>
+    <p class="fade">When the AC quits, every minute counts. We get a tech to your door fast, across the Phoenix area.</p>
+    <div class="times fade"><div>12:30<small>You call</small></div><i></i><div>~1:00<small>Joseph arrives</small></div></div></div>
+  <img class="fade" data-src="IMG/2.jpg" alt="Cool Zone service truck" loading="lazy">
+</section>
+
+<section class="person">
+  <div class="ph fade"><img data-src="IMG/5.jpg" alt="The Cool Zone team" loading="lazy">
+    <div class="cap"><blockquote>“They treat you as priority and as a person, not just a number.”</blockquote><div class="sc">4.9<small>from 642 Google reviews</small></div></div></div>
+</section>
+
+<section class="end" id="call">
+  <h2 class="d fade">Cool air, honest bill.</h2>
+  <p class="fade">Call or text for repairs, maintenance plans and new systems anywhere in the Valley.</p>
+  <div class="row fade"><a class="btn w" href="tel:+16232500012">Call (623) 250-0012</a><a class="btn o" href="sms:+16232500012?&body=Hi%20Cool%20Zone%2C%20my%20AC%20needs%20a%20look.">Text us</a></div>
+</section>
+<footer>Cool Zone Air Conditioning &amp; Heating, Phoenix AZ</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/cool-zone-air':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/cool-zone-air';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+document.getElementById('unit').style.backgroundImage=`url(${IMG}/6.jpg)`;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* cool airflow: particles advected through a flow field, deflected by the cursor */
+(()=>{const cv=document.getElementById('air'),g=cv.getContext('2d'),hero=document.getElementById('hero');let W,H,d;
+ const size=()=>{d=Math.min(2,devicePixelRatio);W=cv.width=cv.clientWidth*d;H=cv.height=cv.clientHeight*d;g.fillStyle='rgba(6,40,58,1)';g.clearRect(0,0,W,H)};size();addEventListener('resize',size);
+ let mx=-9999,my=-9999;hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=(e.clientX-r.left)*d;my=(e.clientY-r.top)*d});hero.addEventListener('pointerleave',()=>{mx=my=-9999});
+ const N=900,P=[];const spawn=p=>{p.x=W*(.62+Math.random()*.12);p.y=H*(.2+Math.random()*.6);p.l=0;p.L=140+Math.random()*220;p.s=.8+Math.random()*.8;return p};
+ for(let i=0;i<N;i++){const p=spawn({});p.l=Math.random()*p.L;P.push(p)}
+ const T0=performance.now();
+ (function f(){requestAnimationFrame(f);const t=(performance.now()-T0)/1000;
+  g.globalCompositeOperation='destination-out';g.fillStyle='rgba(0,0,0,.08)';g.fillRect(0,0,W,H);g.globalCompositeOperation='lighter';
+  for(const p of P){const nx=p.x/W,ny=p.y/H;
+   let vx=-2.2-Math.sin(ny*6+t*.6)*.6, vy=Math.sin(nx*5+t*.8+ny*3)*1.1+Math.cos(nx*3-t*.5)*.6;
+   const dx=p.x-mx,dy=p.y-my,dd=dx*dx+dy*dy,R=(120*d)**2;if(dd<R){const k=(1-dd/R)*4.5;vx+=dx/Math.sqrt(dd+1)*k;vy+=dy/Math.sqrt(dd+1)*k}
+   const ox=p.x,oy=p.y;p.x+=vx*p.s*d*(reduce?0:1);p.y+=vy*p.s*d*(reduce?0:1);p.l++;
+   const a=Math.sin(Math.min(1,p.l/p.L)*Math.PI)*.38;g.strokeStyle=`rgba(159,233,255,${a})`;g.lineWidth=1.1*d;g.beginPath();g.moveTo(ox,oy);g.lineTo(p.x,p.y);g.stroke();
+   if(p.l>p.L||p.x<-20)spawn(p)}
+  g.globalCompositeOperation='source-over'})();})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.id==='bars')e.target.classList.add('go');io.unobserve(e.target)}}),{threshold:.3});
+document.querySelectorAll('.fade,#bars').forEach(el=>io.observe(el));
+</script></body></html>
