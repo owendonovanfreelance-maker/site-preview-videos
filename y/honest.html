@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honest Pool Care | Pool service and repair in Scottsdale</title>
+<meta name="description" content="Flat-rate pool service and same-day repairs in Scottsdale. 4.8 from 115 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f5ef;--ink:#16181b;--blue:#0f76c6;--hl:#fff07a;--muted:#6a6a66;--rule:#d9d4c7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Source Sans 3',sans-serif;font-size:18px;line-height:1.6;background:var(--paper);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.s{font-family:'Source Serif 4',serif}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn{display:inline-block;padding:14px 24px;font-weight:700;text-decoration:none;border-radius:4px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.b{background:var(--blue);color:#fff}.btn.o{border:1.5px solid currentColor}.btn.k{background:var(--ink);color:#fff}
+mark{background:linear-gradient(transparent 55%,var(--hl) 55%);color:inherit;padding:0 2px}
+
+.hero{min-height:100svh;display:grid;grid-template-columns:1.15fr 1fr;position:relative}
+.top{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font-family:'Source Serif 4';font-weight:700;font-size:22px}
+.top a{text-decoration:none;font-weight:700;background:var(--paper);padding:8px 14px;border-radius:6px}
+.entry{padding:120px clamp(20px,5vw,72px) 60px;display:flex;flex-direction:column;justify-content:center}
+.entry h1{font-family:'Source Serif 4';font-weight:700;font-size:clamp(52px,6.6vw,108px);line-height:.95;letter-spacing:-.025em}
+.entry .pr{margin:14px 0 6px;font-family:'Source Serif 4';font-size:20px;color:var(--muted)}
+.entry .pr i{margin-left:12px}
+.entry ol{list-style:none;counter-reset:d;margin-top:22px;border-top:1px solid var(--rule)}
+.entry li{counter-increment:d;display:grid;grid-template-columns:34px 1fr;gap:8px;padding:14px 0;border-bottom:1px solid var(--rule);font-family:'Source Serif 4';font-size:clamp(18px,1.4vw,21px);line-height:1.45;opacity:0;transform:translateY(8px);transition:all .6s}
+.entry li.in{opacity:1;transform:none}
+.entry li:before{content:counter(d) ".";font-weight:700;color:var(--blue)}
+.entry li em{display:block;font-size:.82em;color:var(--muted);margin-top:4px}
+.entry .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.pic{position:relative;overflow:hidden;min-height:60vh}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .tag{position:absolute;left:20px;bottom:20px;background:var(--paper);padding:10px 14px;font-size:15px;border-radius:4px;max-width:80%}
+.pic .tag b{color:var(--blue)}
+
+.flat{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,100px);align-items:start;border-top:1px solid var(--rule)}
+.flat h2{font-family:'Source Serif 4';font-weight:700;font-size:clamp(42px,5vw,80px);line-height:1;letter-spacing:-.02em}
+.flat p{margin-top:18px;color:var(--muted);max-width:40ch}
+.bill{background:#fff;border:1px solid var(--rule);padding:28px}
+.bill .r{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--rule)}
+.bill .r span:last-child{color:var(--muted)}
+.bill .t{display:flex;justify-content:space-between;padding-top:16px;font-family:'Source Serif 4';font-weight:700;font-size:24px}
+.bill .t span:last-child{color:var(--blue)}
+.bill blockquote{margin-top:22px;font-family:'Source Serif 4';font-style:italic;font-size:19px}
+.bill cite{display:block;font:400 14px 'Source Sans 3';color:var(--muted);margin-top:6px;font-style:normal}
+
+.away{background:var(--ink);color:var(--paper);padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.away h2{font-family:'Source Serif 4';font-weight:700;font-size:clamp(42px,5vw,80px);line-height:1;letter-spacing:-.02em}
+.away p{margin-top:18px;color:#bcbab2;max-width:42ch}
+.away blockquote{font-family:'Source Serif 4';font-size:clamp(22px,2vw,30px);line-height:1.35}
+.away cite{display:block;font:400 14px 'Source Sans 3';color:#9a9890;margin-top:12px;font-style:normal}
+.away .km{font-family:'Source Serif 4';font-size:clamp(70px,9vw,140px);line-height:.85;color:var(--hl);margin-bottom:14px}
+
+.rent{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.rent .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.rent h2{font-family:'Source Serif 4';font-weight:700;font-size:clamp(42px,5vw,80px);line-height:1;letter-spacing:-.02em;max-width:16ch}
+.rent .sc{font-family:'Source Serif 4';font-weight:700;font-size:clamp(70px,8vw,120px);line-height:.85;color:var(--blue);text-align:right}
+.rent .sc small{display:block;font:400 15px 'Source Sans 3';color:var(--muted);margin-top:8px}
+.rg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.rg img{width:100%;aspect-ratio:1;object-fit:cover}
+.rent blockquote{margin-top:40px;font-family:'Source Serif 4';font-size:clamp(24px,2.4vw,36px);max-width:34ch;line-height:1.3}
+.rent cite{display:block;font:400 14px 'Source Sans 3';color:var(--muted);margin-top:8px;font-style:normal}
+
+.end{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);background:var(--blue);color:#fff}
+.end h2{font-family:'Source Serif 4';font-weight:700;font-size:clamp(54px,7.6vw,128px);line-height:.95;letter-spacing:-.025em;max-width:13ch}
+.end p{margin:22px 0 30px;max-width:42ch}
+.end .row{display:flex;gap:12px;flex-wrap:wrap}
+.end .btn.w{background:#fff;color:var(--blue)}
+footer{background:var(--ink);color:#9a9890;font-size:14px;padding:22px clamp(20px,6vw,90px)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:900px){.hero,.flat,.away{grid-template-columns:1fr}.rg{grid-template-columns:1fr 1fr}.rent .sc{text-align:left}}
+@media(prefers-reduced-motion:reduce){.fade,.entry li{opacity:1;transform:none}}
+</style></head><body>
+<header class="hero">
+  <div class="top"><b>Honest Pool Care</b><a href="tel:+14804625901">(480) 462-5901</a></div>
+  <div class="entry">
+    <h1>hon·est pool care</h1>
+    <div class="pr">/ˈänəst ˈpo͞ol ˌker/<i>noun, Scottsdale</i></div>
+    <ol id="defs">
+      <li><span>A pool company that replaces your pump <mark>the same afternoon you call</mark>, at a fair price.<em>“Called in the morning and they successfully replaced the pump that afternoon.”</em></span></li>
+      <li><span>Someone you can trust with your backyard <mark>while you're overseas.</mark><em>“From overseas my husband got in touch via text with Chris.”</em></span></li>
+      <li><span>Flat-rate service. <mark>No surprise chemical bills.</mark><em>“They use flat rate so there's no surprise chemical billings.”</em></span></li>
+      <li><span>The company people hand <mark>all their rental properties</mark> to.<em>“We love them so much we had them take over all our rental properties.”</em></span></li>
+    </ol>
+    <div class="row"><a class="btn b" href="#call">Get a flat-rate quote</a><a class="btn o" href="tel:+14804625901">Call Chris</a></div>
+  </div>
+  <div class="pic"><img data-src="IMG/0.jpg" alt="Desert pool at sunset"><div class="tag">See also: <b>living up to the name.</b> 4.8 stars, 115 Google reviews.</div></div>
+</header>
+
+<section class="flat">
+  <div><h2 class="fade">One flat rate. You'll never be surprised by a bill.</h2>
+    <p class="fade">Chemicals, cleaning and the weekly checks, all in one monthly price. Repairs are quoted before we start, so you decide.</p></div>
+  <div class="bill fade" aria-label="What weekly service includes">
+    <div class="r"><span>Weekly cleaning and skimming</span><span>Included</span></div>
+    <div class="r"><span>Chemicals and balancing</span><span>Included</span></div>
+    <div class="r"><span>Filter and equipment checks</span><span>Included</span></div>
+    <div class="r"><span>Surprise chemical charges</span><span>Never</span></div>
+    <div class="t"><span>Your monthly price</span><span>One flat rate</span></div>
+    <blockquote>“They use flat rate so there's no surprise chemical billings.”<cite>Google review</cite></blockquote>
+  </div>
+</section>
+
+<section class="away">
+  <div><div class="km fade">Overseas.</div><h2 class="fade">They'd never met. Chris fixed it anyway.</h2>
+    <p class="fade">A Scottsdale homeowner was abroad when the pool needed an urgent repair. One text, a neighbour with the key, and it was handled.</p></div>
+  <blockquote class="fade">“From overseas my husband got in touch via text with Chris. They met with our neighbors who let them into our yard and promptly made the repair.”<cite>Google review, 5 stars</cite></blockquote>
+</section>
+
+<section class="rent">
+  <div class="hd"><h2 class="fade">Trusted with homes, rentals and everything in between.</h2><div class="sc fade">4.8<small>from 115 Google reviews</small></div></div>
+  <div class="rg"><img class="fade" data-src="IMG/3.jpg" alt="Pool cleaning hose and equipment" loading="lazy"><img class="fade" data-src="IMG/2.jpg" alt="Pool with cactus garden" loading="lazy"><img class="fade" data-src="IMG/4.jpg" alt="Pool cleaning equipment by the water" loading="lazy"><img class="fade" data-src="IMG/1.jpg" alt="Green pool before and clear pool after service" loading="lazy"></div>
+  <blockquote class="fade">“Called Honest Pool Care in the morning and they successfully replaced the pump that afternoon, at a great price. The company lives up to their name!”<cite>Google review</cite></blockquote>
+</section>
+
+<section class="end" id="call">
+  <h2 class="fade">Pool care that lives up to the name.</h2>
+  <p class="fade">Weekly service, same-day repairs and one flat rate across Scottsdale. Text Chris for a quote.</p>
+  <div class="row fade"><a class="btn w" href="sms:+14804625901?&body=Hi%20Chris%2C%20I%27d%20like%20a%20flat-rate%20pool%20service%20quote.">Text Chris</a><a class="btn o" href="tel:+14804625901">Call (480) 462-5901</a></div>
+</section>
+<footer>Honest Pool Care, Scottsdale AZ</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/honest-pool-care':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/honest-pool-care';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+[...document.querySelectorAll('#defs li')].forEach((l,i)=>setTimeout(()=>l.classList.add('in'),reduce?0:500+i*700));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script></body></html>
