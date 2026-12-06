@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lantern Year, a novel by Jordan Avery</title>
+<meta name="description" content="The Lantern Year by Jordan Avery. Read the first chapter free, then pre-order the hardcover, paperback or eBook.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"The Lantern Year","author":{"@type":"Person","name":"Jordan Avery"},"datePublished":"2027-02-14","bookFormat":["https://schema.org/Hardcover","https://schema.org/Paperback","https://schema.org/EBook"],"offers":[{"@type":"Offer","name":"Hardcover","price":"26.00","priceCurrency":"USD","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Paperback","price":"17.99","priceCurrency":"USD","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"eBook","price":"9.99","priceCurrency":"USD","availability":"https://schema.org/PreOrder"}]}</script>
+<style>
+:root{--ground:#EDF0EB;--ink:#0D3438;--gold:#E8B84A;--gold2:#C99A33;--paper:#FBF7EE;--muted:#566865;--d:'Gloock',Georgia,serif;--b:'Literata',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ground);color:var(--ink);font:400 18px/1.65 var(--b);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+h2{font:400 clamp(38px,5vw,60px)/1.05 var(--d);letter-spacing:-.01em}
+
+/* top bar */
+.top{position:absolute;inset:0 0 auto;z-index:5;color:var(--paper)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.mark{font:400 23px/1 var(--d);text-decoration:none}
+.nav{display:flex;gap:30px;font-size:15px}
+.nav a{text-decoration:none;opacity:.8}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(ellipse 46% 62% at 27% 56%,rgba(232,184,74,.26),transparent 64%),var(--ink);color:var(--paper);padding:120px 0 96px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:48px;align-items:center}
+.stage{height:560px;display:grid;place-items:center;perspective:1700px;position:relative}
+.glow{position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,120,.35),transparent 66%);filter:blur(10px);animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.6;transform:scale(.94)}}
+.book{width:300px;height:450px;position:relative;transform-style:preserve-3d;transform:rotateY(var(--ry,24deg)) rotateX(var(--rx,3deg));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.book.intro{transform:rotateY(-120deg) rotateX(3deg);transition:none}
+.book.spin{transition:transform 1.9s cubic-bezier(.16,.84,.24,1)}
+.face{position:absolute;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.cover{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:left center;transform:translateZ(21px);transition:transform 1.15s cubic-bezier(.6,.04,.2,1)}
+.book.open .cover{transform:translateZ(21px) rotateY(-158deg)}
+.cf{inset:0;border-radius:2px 7px 7px 2px;background:linear-gradient(100deg,rgba(0,0,0,.18) 0 3%,rgba(255,255,255,.12) 4%,transparent 9%),var(--gold);color:var(--ink);padding:44px 34px 34px;display:flex;flex-direction:column;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.cf .t{font:400 56px/.95 var(--d);letter-spacing:-.01em}
+.cf .q{font:italic 400 15px/1.4 var(--b);margin-top:16px;max-width:200px}
+.cf svg{margin:auto auto 22px;display:block}
+.cf .a{font:400 20px/1 var(--d);letter-spacing:.02em}
+.ci{inset:0;transform:rotateY(180deg);border-radius:7px 2px 2px 7px;background:repeating-linear-gradient(45deg,#d7a740 0 14px,#d09f38 14px 28px);box-shadow:inset 0 0 0 10px #c99a33}
+.first{top:5px;bottom:5px;left:0;right:6px;transform:translateZ(19px);background:var(--paper);color:var(--ink);padding:56px 30px;border-radius:0 4px 4px 0}
+.first b{display:block;font:400 30px/1 var(--d);margin-bottom:18px}
+.first p{font-size:13.5px;line-height:1.6}
+.back{inset:0;transform:translateZ(-21px) rotateY(180deg);background:var(--gold2);border-radius:7px 2px 2px 7px;padding:40px 30px;color:var(--ink);font-size:14px}
+.spine{top:0;left:-21px;width:42px;height:100%;transform:rotateY(-90deg);background:linear-gradient(90deg,#b8892c,#d6a744 45%,#b8892c);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.spine span{writing-mode:vertical-rl;transform:rotate(180deg);font:400 17px/1 var(--d);letter-spacing:.04em;white-space:nowrap}
+.edge{top:5px;left:275px;width:38px;height:440px;transform:rotateY(90deg);background:repeating-linear-gradient(90deg,#f6efe0 0 1px,#e2d8c0 1px 2px)}
+.shadow{position:absolute;bottom:40px;width:300px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(18px)}
+
+.copy h1{font:400 clamp(60px,8.4vw,112px)/.9 var(--d);letter-spacing:-.02em}
+.by{font:italic 400 22px/1.4 var(--b);margin-top:14px;opacity:.9}
+.log{font-size:20px;line-height:1.55;margin-top:26px;max-width:30em;opacity:.92}
+.rel{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:28px;font-size:16px}
+.rel strong{font-weight:600}
+.pill{background:rgba(232,184,74,.18);color:var(--gold);border-radius:99px;padding:4px 12px;font-size:14px}
+.fmt{border:0;display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.fmt label{position:relative}
+.fmt input{position:absolute;opacity:0}
+.fmt span{display:flex;flex-direction:column;border:1.5px solid rgba(251,247,238,.28);border-radius:12px;padding:10px 18px 9px;min-width:124px;transition:.2s}
+.fmt b{font-weight:600;font-size:16px}
+.fmt i{font-style:normal;font-size:14px;opacity:.75}
+.fmt input:checked+span{border-color:var(--gold);background:rgba(232,184,74,.12)}
+.fmt input:focus-visible+span{outline:3px solid var(--gold);outline-offset:3px}
+.acts{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.buy{background:var(--gold);color:var(--ink);border:0;border-radius:12px;padding:16px 24px;font-weight:600;font-size:17px;transition:transform .15s,background .2s}
+.buy:hover{background:#f3c75c}
+.buy:active{transform:scale(.98)}
+.ghost{background:transparent;color:var(--paper);border:1.5px solid rgba(251,247,238,.4);border-radius:12px;padding:16px 22px;font-size:17px}
+.ghost:hover{border-color:var(--paper)}
+.fine{font-size:14px;opacity:.7;margin-top:14px}
+
+/* about the book */
+.about{padding:120px 0 110px}
+.about .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:72px}
+.open{font:400 clamp(30px,3.6vw,46px)/1.15 var(--d)}
+.sum p+p{margin-top:16px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin-top:34px;font-size:15px}
+.facts dt{color:var(--muted)}
+
+/* reader */
+.read{background:#DFE5DE;padding:110px 0}
+.read .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.read .head p{max-width:24em;color:var(--muted)}
+.spread{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border-radius:6px;box-shadow:0 30px 60px -30px rgba(13,52,56,.45);position:relative;min-height:560px;transition:opacity .28s}
+.spread.turn{opacity:0}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:70px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(13,52,56,.09) 45%,rgba(13,52,56,.14) 50%,rgba(13,52,56,.09) 55%,transparent);pointer-events:none}
+.pg{padding:64px 60px 56px;position:relative;font-size:17.5px;line-height:1.8}
+.pg h3{font:400 38px/1 var(--d);margin-bottom:26px}
+.pg p+p{text-indent:1.4em}
+.pg .n{position:absolute;bottom:22px;left:0;right:0;text-align:center;font:italic 14px var(--b);color:var(--muted)}
+.pg.end{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
+.pg.end .buy{margin-top:8px}
+.ctl{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:26px}
+.ctl button{background:var(--ink);color:var(--paper);border:0;border-radius:99px;width:52px;height:52px;font-size:22px}
+.ctl button:disabled{opacity:.25;cursor:default}
+.ctl span{font-size:15px;color:var(--muted);min-width:150px;text-align:center}
+
+/* author */
+.author{padding:120px 0}
+.author .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.portrait{aspect-ratio:4/5;border-radius:8px;background:var(--ink);display:grid;place-items:center;position:relative;overflow:hidden}
+.portrait svg{width:70%}
+.portrait figcaption,.ph figcaption{position:absolute;left:16px;bottom:14px;font:italic 14px var(--b);color:rgba(251,247,238,.75)}
+.bio p{margin-top:18px}
+.bio .sig{font:400 30px/1 var(--d);margin-top:28px}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.ph{aspect-ratio:4/3;border-radius:8px;position:relative;overflow:hidden}
+.ph:nth-child(1){background:radial-gradient(circle at 70% 30%,#E8B84A,transparent 55%),#2D5B5F}
+.ph:nth-child(2){background:radial-gradient(circle at 30% 70%,#F4E3B5,transparent 50%),#7C8F7A}
+.ph:nth-child(3){background:radial-gradient(circle at 50% 40%,#E8B84A 0 8%,transparent 9%),linear-gradient(#0D3438,#26545A)}
+
+/* reviews */
+.rev{background:var(--paper);padding:120px 0}
+.rev .note{color:var(--muted);margin-top:14px;font-size:15px}
+.quotes{margin-top:56px;display:grid;gap:56px}
+.quotes blockquote{font:400 clamp(28px,3.4vw,42px)/1.2 var(--d);max-width:20em}
+.quotes blockquote:nth-child(2){margin-left:auto;text-align:right}
+.quotes cite{display:block;font:italic 400 16px/1.4 var(--b);color:var(--muted);margin-top:14px}
+.media{margin-top:80px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.media div{background:var(--ground);border-radius:10px;padding:20px 22px}
+.media small{display:block;color:var(--muted);font-size:14px}
+.media b{display:block;font-weight:600;font-size:17px;line-height:1.35;margin-top:6px}
+
+/* buy band */
+.band{background:var(--ink);color:var(--paper);padding:120px 0 100px}
+.band h2{max-width:12em}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.opt{border:1.5px solid rgba(251,247,238,.2);border-radius:16px;padding:28px 26px;display:flex;flex-direction:column}
+.opt h3{font:400 30px/1 var(--d)}
+.opt p{font-size:15.5px;opacity:.8;margin:12px 0 22px;flex:1}
+.opt .pr{font:400 26px/1 var(--d);color:var(--gold);margin-bottom:16px}
+.news{margin-top:70px;display:flex;gap:32px;align-items:center;flex-wrap:wrap;justify-content:space-between;background:rgba(251,247,238,.06);border-radius:16px;padding:30px 32px}
+.news h3{font:400 28px/1.1 var(--d)}
+.news p{opacity:.75;font-size:15px;margin-top:6px}
+.news form{display:flex;gap:10px;flex-wrap:wrap}
+.news input{font:inherit;font-size:16px;border:0;border-radius:12px;padding:15px 18px;min-width:260px;background:var(--paper);color:var(--ink)}
+footer{background:var(--ink);color:rgba(251,247,238,.6);font-size:14px;padding:0 0 110px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(251,247,238,.12);padding-top:26px}
+
+/* demo controls */
+.demo{position:fixed;left:16px;bottom:16px;z-index:20;background:#fff;color:var(--ink);border-radius:14px;box-shadow:0 12px 40px -10px rgba(0,0,0,.4);padding:12px 14px;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 32px);font-size:14px;line-height:1.35}
+.demo p{max-width:250px}
+.sw{display:flex;align-items:center;gap:8px;white-space:nowrap;background:none;border:0;color:var(--ink);font-weight:600;font-size:14px}
+.sw i{width:38px;height:22px;border-radius:99px;background:#c9d1cc;position:relative;transition:.2s}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
+.sw[aria-checked=true] i{background:var(--ink)}
+.sw[aria-checked=true] i::after{left:19px;background:var(--gold)}
+
+dialog{border:0;border-radius:18px;padding:34px 32px 28px;max-width:420px;width:calc(100vw - 40px);color:var(--ink);background:var(--paper);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(13,52,56,.55)}
+dialog h3{font:400 30px/1.05 var(--d)}
+dialog p{font-size:16px;margin-top:12px}
+dialog .line{display:flex;justify-content:space-between;background:#fff;border-radius:12px;padding:14px 16px;margin-top:18px;font-weight:600}
+dialog .buy{width:100%;margin-top:20px}
+
+@media (max-width:860px){
+ .nav{display:none}
+ .hero{padding:96px 0 70px}
+ .hero .wrap,.about .wrap,.author .wrap{grid-template-columns:1fr;gap:36px}
+ .stage{height:400px}
+ .book{scale:.74}
+ .spread{grid-template-columns:1fr;min-height:0}
+ .spread::after{display:none}
+ .pg{padding:44px 28px 60px;font-size:17px}
+ .media{grid-template-columns:1fr 1fr}
+ .opts{grid-template-columns:1fr}
+ .quotes blockquote:nth-child(2){text-align:left;margin-left:0}
+ .demo p{display:none}
+ .news input{min-width:0;flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="mark" href="#">Jordan Avery</a>
+ <nav class="nav" aria-label="Main"><a href="#book">The book</a><a href="#read">Read chapter one</a><a href="#author">About Jordan</a><a href="#reviews">Reviews</a><a href="#buy">Buy</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="top">
+ <div class="wrap">
+  <div class="stage" id="stage" aria-hidden="true">
+   <div class="glow"></div>
+   <div class="shadow"></div>
+   <div class="book intro" id="book">
+    <div class="face back"><p>Twenty-two years after her brother stepped off a ferry and never came home, Nell Avery finds a paper boat in his handwriting, dated three weeks too late.</p></div>
+    <div class="face spine"><span>The Lantern Year &nbsp; Jordan Avery</span></div>
+    <div class="face edge"></div>
+    <div class="face first"><b>Chapter One</b><p>The ferry left Harlow Point at six every evening, and every evening my brother was on it, until the night he wasn't.</p></div>
+    <div class="cover">
+     <div class="face cf">
+      <div class="t">The Lantern Year</div>
+      <div class="q">A novel</div>
+      <svg width="96" height="120" viewBox="0 0 96 120" fill="none" stroke="#0D3438" stroke-width="3"><path d="M30 26h36M36 26V14h24v12"/><path d="M26 34q22-14 44 0v52q-22 12-44 0z"/><circle cx="48" cy="60" r="9" fill="#0D3438"/><path d="M48 86v22M36 108h24"/></svg>
+      <div class="a">Jordan Avery</div>
+     </div>
+     <div class="face ci"></div>
+    </div>
+   </div>
+  </div>
+  <div class="copy">
+   <h1>The Lantern Year</h1>
+   <p class="by">A novel by Jordan Avery</p>
+   <p class="log">A ferry town, a brother who never came home, and the paper boat that turned up twenty-two years too late.</p>
+   <p class="rel"><strong id="relText">Out 14 February 2027</strong><span class="pill" id="count"></span></p>
+   <fieldset class="fmt" id="fmt"><legend class="sr">Choose a format</legend>
+    <label><input type="radio" name="f" value="hard" checked><span><b>Hardcover</b><i>$26.00</i></span></label>
+    <label><input type="radio" name="f" value="paper"><span><b>Paperback</b><i>$17.99</i></span></label>
+    <label><input type="radio" name="f" value="ebook"><span><b>eBook</b><i>$9.99</i></span></label>
+   </fieldset>
+   <div class="acts"><button class="buy" id="buy" data-k="hard">Pre-order the hardcover, $26.00</button><button class="ghost" id="readBtn">Read chapter one</button></div>
+   <p class="fine" id="fine">Secure checkout with Stripe. Pre-orders ship, and eBooks unlock, on release day.</p>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="book">
+ <div class="wrap">
+  <p class="open">Nell Avery was eleven the summer her brother got off the ferry at Calder and never came back.</p>
+  <div class="sum">
+   <p>Her mother set a place for him at every dinner. Nell kept a lamp burning on the porch, sure that if the light stayed on, the boat would find its way home.</p>
+   <p>Twenty-two years later she returns to Harlow Point to sell the family house. In a kitchen drawer, under the takeout menus and dead batteries, she finds a paper boat in her brother's handwriting. It's dated three weeks after he disappeared.</p>
+   <p><em>The Lantern Year</em> is a novel about the stories small towns tell to protect themselves, and the people who keep the lights on anyway.</p>
+   <dl class="facts"><dt>Release</dt><dd>14 February 2027</dd><dt>Formats</dt><dd>Hardcover, paperback and eBook</dd><dt>Pages</dt><dd>312</dd><dt>Publisher</dt><dd>Harlow Point Press</dd></dl>
+  </div>
+ </div>
+</section>
+
+<section class="read" id="read">
+ <div class="wrap">
+  <div class="head"><h2>Read the first chapter</h2><p>Free, no sign-up. If it grabs you, the rest arrives on release day.</p></div>
+  <div class="spread" id="spread" tabindex="0" aria-live="polite" aria-label="Chapter one reader. Use the arrow keys to turn pages.">
+   <div class="pg" id="pgL"></div><div class="pg" id="pgR"></div>
+  </div>
+  <div class="ctl"><button id="prev" aria-label="Previous page">&#8592;</button><span id="pnum"></span><button id="next" aria-label="Next page">&#8594;</button></div>
+ </div>
+</section>
+
+<section class="author" id="author">
+ <div class="wrap">
+  <figure class="portrait">
+   <svg viewBox="0 0 200 200" fill="none"><circle cx="100" cy="92" r="70" fill="url(#g)"/><text x="100" y="112" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="58" fill="#0D3438">JA</text><defs><radialGradient id="g"><stop offset="0" stop-color="#F6D98A"/><stop offset="1" stop-color="#E8B84A"/></radialGradient></defs></svg>
+   <figcaption>Your author photo</figcaption>
+  </figure>
+  <div class="bio">
+   <h2>About Jordan</h2>
+   <p>Jordan Avery writes about small towns and the people who stay in them. Before writing full time, Jordan worked summers as a ferry deckhand and spent eleven years teaching high-school English.</p>
+   <p>Jordan lives in Atlanta with a patient partner, an impatient dog and far too many notebooks. <em>The Lantern Year</em> is Jordan's first novel.</p>
+   <p class="sig">Jordan Avery</p>
+   <div class="photos">
+    <figure class="ph"><figcaption>At the launch</figcaption></figure>
+    <figure class="ph"><figcaption>Where it was written</figcaption></figure>
+    <figure class="ph"><figcaption>Signing night</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="rev" id="reviews">
+ <div class="wrap">
+  <h2>What readers are saying</h2>
+  <p class="note">Sample quotes for this demo. Your real reviews and press mentions go here.</p>
+  <div class="quotes">
+   <blockquote>“I read it in one sitting, then left the lamp on for a while.”<cite>Early reader</cite></blockquote>
+   <blockquote>“Quiet, exact, and it lands like a punch.”<cite>Book club host</cite></blockquote>
+   <blockquote>“The ending earns every single tear.”<cite>Advance review</cite></blockquote>
+  </div>
+  <div class="media">
+   <div><small>Radio interview</small><b>Morning show conversation about the book</b></div>
+   <div><small>Podcast</small><b>An hour on writing the South</b></div>
+   <div><small>Book club pick</small><b>February selection</b></div>
+   <div><small>Launch event</small><b>Reading and signing at your local bookstore</b></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="buy">
+ <div class="wrap">
+  <h2 id="bandTitle">Pre-order The Lantern Year</h2>
+  <div class="opts">
+   <div class="opt"><h3>Hardcover</h3><p>First printing, with a signed bookplate for every pre-order.</p><div class="pr">$26.00</div><button class="buy" data-k="hard">Pre-order the hardcover, $26.00</button></div>
+   <div class="opt"><h3>Paperback</h3><p>Lighter to carry, same story, ships the week of release.</p><div class="pr">$17.99</div><button class="buy" data-k="paper">Pre-order the paperback, $17.99</button></div>
+   <div class="opt"><h3>eBook</h3><p>Kindle, Apple Books and Kobo files, sent by email.</p><div class="pr">$9.99</div><button class="buy" data-k="ebook">Pre-order the eBook, $9.99</button></div>
+  </div>
+  <div class="news">
+   <div><h3>Get chapter two by email</h3><p>One email now, one on release day. Nothing else.</p></div>
+   <form id="nf"><label class="sr" for="em">Email address</label><input id="em" type="email" required placeholder="you@email.com"><button class="buy" type="submit">Send me chapter two</button></form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2027 Jordan Avery</span><span>Website by Owen Donovan</span></div></footer>
+
+<div class="demo" role="region" aria-label="Demo controls">
+ <p>Demo for your book. Your cover, words and photos replace these.</p>
+ <button class="sw" id="sw" role="switch" aria-checked="false"><i></i>Show release day</button>
+</div>
+
+<dialog id="co">
+ <h3>Secure checkout</h3>
+ <p>On your live site, this button opens Stripe Checkout for:</p>
+ <div class="line"><span id="coItem">Hardcover pre-order</span><span id="coPrice">$26.00</span></div>
+ <p>Card, Apple Pay and Google Pay. Buyers get a receipt straight away, and eBook buyers get their download link by email.</p>
+ <button class="buy" id="coClose">Close</button>
+</dialog>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const F={hard:['hardcover',26],paper:['paperback',17.99],ebook:['eBook',9.99]};
+const REL=new Date('2027-02-14T00:00:00');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let released=false,cur='hard';
+const money=n=>'$'+n.toFixed(2);
+const label=k=>(released?'Buy the ':'Pre-order the ')+F[k][0]+', '+money(F[k][1]);
+function upd(){
+ $('#buy').dataset.k=cur;
+ $$('.buy[data-k]').forEach(b=>b.textContent=label(b.dataset.k));
+ const days=Math.ceil((REL-new Date())/864e5);
+ $('#relText').textContent=released?'Out now':'Out 14 February 2027';
+ const c=$('#count');c.textContent=days+' days to go';c.hidden=released||days<1;
+ $('#fine').textContent=released?'Secure checkout with Stripe. eBooks arrive by email straight away.':'Secure checkout with Stripe. Pre-orders ship, and eBooks unlock, on release day.';
+ $('#bandTitle').textContent=(released?'Buy ':'Pre-order ')+'The Lantern Year';
+}
+$('#fmt').addEventListener('change',e=>{cur=e.target.value;upd()});
+$('#sw').addEventListener('click',e=>{released=!released;e.currentTarget.setAttribute('aria-checked',released);upd()});
+
+/* checkout */
+const co=$('#co');
+document.addEventListener('click',e=>{const b=e.target.closest('.buy[data-k]');if(!b)return;const k=b.dataset.k;
+ $('#coItem').textContent=F[k][0][0].toUpperCase()+F[k][0].slice(1)+(released?'':' pre-order');$('#coPrice').textContent=money(F[k][1]);co.showModal()});
+$('#coClose').addEventListener('click',()=>co.close());
+$('#nf').addEventListener('submit',e=>{e.preventDefault();e.target.innerHTML='<p style="font-size:17px">Thanks. Chapter two is on its way to your inbox.</p>'});
+
+/* book: intro spin, tilt, open */
+const book=$('#book'),hero=$('#top');
+if(reduce){book.classList.remove('intro')}else{requestAnimationFrame(()=>requestAnimationFrame(()=>{book.classList.add('spin');book.classList.remove('intro');setTimeout(()=>book.classList.remove('spin'),2000)}))}
+if(!reduce&&matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>{if(book.classList.contains('spin'))return;const r=hero.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;book.style.setProperty('--ry',(24+x*18)+'deg');book.style.setProperty('--rx',(3-y*8)+'deg')});
+ hero.addEventListener('pointerleave',()=>{book.style.removeProperty('--ry');book.style.removeProperty('--rx')})}
+$('#readBtn').addEventListener('click',()=>{book.classList.add('open');setTimeout(()=>{$('#read').scrollIntoView({behavior:reduce?'auto':'smooth'});setTimeout(()=>book.classList.remove('open'),1200)},reduce?0:950)});
+
+/* reader */
+const P=[
+ '<h3>Chapter One</h3><p>The ferry left Harlow Point at six every evening, and every evening my brother was on it, until the night he wasn\'t.</p><p>I was eleven that summer. Old enough to be trusted with the lamp on the porch, young enough to believe that if I kept it lit, the boat would always find its way home. Mama said that was superstition. Then she checked the wick herself before bed.</p>',
+ '<p>Theo was nineteen and full of plans he only told the water. He worked the ticket booth for Mr. Pruitt, folded boats out of the tickets nobody bought, and set them loose off the end of the dock with my name written on the sails.</p><p>“So they know who to come back to,” he said.</p><p>I kept every one that drifted back. Forty-one by July. I counted them the way other kids counted the days until school.</p>',
+ '<p>The night of the storm, the six o\'clock ferry was late. Not by much. Ten minutes, then twenty. The harbor bell rang the way it did for fog, though there wasn\'t any.</p><p>I lit the lamp early. Mama stood behind me with her arms crossed so tight I could hear her sleeves.</p><p>At seven the ferry came in. Mr. Pruitt stepped off first, then the Kessler twins, then a man I didn\'t know carrying a guitar case.</p><p>Then nobody.</p>',
+ '<p>“He got off at Calder,” Mr. Pruitt said, not looking at either of us. “Said he\'d catch the late boat back.”</p><p>There was no late boat. Everybody in Harlow Point knew that, even the tourists.</p><p>Mama thanked him like he\'d handed her a receipt. She took my hand, walked me home, and set a second plate at the table. She did that for the rest of the summer.</p><p>I kept the lamp lit for longer than that.</p>',
+ '<p>Twenty-two years later, I came back to sell the house.</p><p>The porch had sagged into a shrug. Someone had painted the shutters a hopeful yellow and given up halfway. The ferry still left at six.</p><p>In the kitchen drawer, under the takeout menus and dead batteries, I found a paper boat I didn\'t remember keeping.</p><p>On the sail, in my brother\'s handwriting, was a date. It was three weeks after he disappeared.</p>',
+ '<div class="endc"><h3>Keep reading</h3><p>That\'s the end of chapter one. Pre-order now and the whole book is yours on release day.</p><button class="buy" data-k="hard">Pre-order the hardcover, $26.00</button></div>'
+];
+let pi=0;const per=()=>innerWidth>860?2:1;
+function paint(){
+ const n=per();if(n===2&&pi%2)pi--;
+ const L=$('#pgL'),R=$('#pgR');
+ const fill=(el,i)=>{el.className='pg'+(i===P.length-1?' end':'');el.innerHTML=(P[i]||'')+(i<P.length-1&&P[i]?'<span class="n">'+(i+1)+'</span>':'')};
+ fill(L,pi);if(n===2){R.hidden=false;fill(R,pi+1)}else R.hidden=true;
+ $('#pnum').textContent=n===2?'Pages '+(pi+1)+' and '+(pi+2)+' of '+P.length:'Page '+(pi+1)+' of '+P.length;
+ $('#prev').disabled=pi===0;$('#next').disabled=pi+n>=P.length;upd();
+}
+function go(d){const n=per(),t=pi+d*n;if(t<0||t>=P.length)return;const s=$('#spread');if(reduce){pi=t;paint();return}s.classList.add('turn');setTimeout(()=>{pi=t;paint();s.classList.remove('turn')},260)}
+$('#prev').addEventListener('click',()=>go(-1));$('#next').addEventListener('click',()=>go(1));
+$('#spread').addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+addEventListener('resize',()=>paint());
+paint();upd();
+})();
+</script>
+</body>
+</html>
