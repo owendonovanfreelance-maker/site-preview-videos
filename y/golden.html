@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Golden Nails Landscape & Irrigation | Landscaping in Doha</title>
+<meta name="description" content="Landscape design, palms, lawns, irrigation and maintenance across Doha, Qatar. 4.6 from 28 Google reviews.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#e8d6b5;--dune:#c9a86f;--palm:#1f4a2c;--leaf:#3d7a3a;--cream:#faf6ee;--ink:#1c241c;--muted:#5f6a5e;--gold:#d4a23b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Outfit',sans-serif;font-size:18px;line-height:1.6;background:var(--cream);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.d{font-family:'Fraunces',serif;font-weight:700;letter-spacing:-.025em;line-height:.95}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.g{background:var(--gold);color:var(--ink)}.btn.p{background:var(--palm);color:#fff}.btn.o{border:2px solid currentColor}
+
+.hero{position:relative;height:100svh;min-height:660px;overflow:hidden;color:#fff;touch-action:pan-y}
+.hero .garden,.hero .sand{position:absolute;inset:0;background-size:cover;background-position:center}
+.hero .sand{background:linear-gradient(180deg,#f0dcb6,#d7b47a 60%,#c49a5b);clip-path:inset(0 0 0 var(--x,50%))}
+.hero .sand:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(170deg,rgba(255,255,255,.08) 0 3px,transparent 3px 22px),radial-gradient(ellipse at 30% 80%,rgba(160,110,50,.35),transparent 60%),radial-gradient(ellipse at 80% 60%,rgba(255,240,210,.4),transparent 55%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,30,20,.5),transparent 35%,transparent 55%,rgba(20,30,20,.6));pointer-events:none}
+.handle{position:absolute;z-index:3;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;cursor:ew-resize}
+.handle i{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#fff;color:var(--palm);display:grid;place-items:center;font-weight:700;font-size:18px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.lab{position:absolute;z-index:3;top:96px;font-size:14px;font-weight:600;background:rgba(0,0,0,.35);padding:6px 12px;border-radius:999px}
+.lab.l{left:clamp(20px,5vw,64px)}.lab.r{right:clamp(20px,5vw,64px)}
+.top{position:absolute;z-index:4;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font-family:'Fraunces';font-weight:700;font-size:23px}
+.top a{text-decoration:none;font-weight:600}
+.hc{position:absolute;z-index:4;left:clamp(20px,5vw,64px);bottom:clamp(30px,7vh,70px);max-width:640px;pointer-events:none}
+.hc>*{pointer-events:auto}
+.hc h1{font-size:clamp(56px,8vw,136px);text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hc p{margin:20px 0 26px;max-width:40ch;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+.hc .row{display:flex;gap:12px;flex-wrap:wrap}
+
+.what{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.what h2{font-size:clamp(46px,5.6vw,92px);max-width:14ch}
+.what>p{margin:18px 0 50px;max-width:48ch;color:var(--muted)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.svc figure{border-radius:20px;overflow:hidden;background:#fff}
+.svc img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.svc figcaption{padding:16px 18px}
+.svc b{display:block;font-family:'Fraunces';font-size:22px}
+.svc span{font-size:15px;color:var(--muted)}
+
+.time{background:var(--palm);color:var(--cream);padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.time h2{font-size:clamp(44px,5.4vw,88px)}
+.time blockquote{font-family:'Fraunces';font-weight:500;font-size:clamp(22px,2.2vw,32px);line-height:1.35}
+.time cite{display:block;font:400 14px 'Outfit';color:#b9cbb5;margin-top:12px;font-style:normal}
+.time .q2{margin-top:30px;font-size:19px;color:#dfe8db}
+
+.work{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.work .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.work h2{font-size:clamp(44px,5.4vw,88px)}
+.work .sc{font-family:'Fraunces';font-size:clamp(70px,8vw,120px);line-height:.85;color:var(--leaf);text-align:right}
+.work .sc small{display:block;font:400 15px 'Outfit';color:var(--muted);margin-top:8px}
+.wg{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:300px 300px;gap:12px}
+.wg img{width:100%;height:100%;object-fit:cover;border-radius:18px}.wg img:first-child{grid-row:span 2}
+
+.end{background:var(--gold);color:var(--ink);padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.end h2{font-size:clamp(54px,7.6vw,128px);max-width:12ch}
+.end p{margin:22px 0 30px;max-width:44ch}
+.end .row{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--palm);color:#b9cbb5;font-size:14px;padding:22px clamp(20px,6vw,90px)}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}.time{grid-template-columns:1fr}.wg{grid-template-columns:1fr;grid-template-rows:240px 200px 200px}.wg img:first-child{grid-row:auto}.work .sc{text-align:left}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}}
+</style></head><body>
+<header class="hero" id="hero">
+  <div class="garden" id="gd"></div><div class="sand" id="sd" aria-hidden="true"></div>
+  <span class="lab l">Your garden</span><span class="lab r">Bare sand</span>
+  <div class="handle" id="hd" role="slider" aria-label="Drag to turn sand into garden" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"><i>⇆</i></div>
+  <div class="top"><b>Golden Nails</b><a href="tel:+97444889950">+974 4488 9950</a></div>
+  <div class="hc"><h1 class="d">From sand to shade.</h1>
+    <p>Landscape design, palms, lawns, irrigation and maintenance across Doha. Drag the line to see what we do with a plot of sand.</p>
+    <div class="row"><a class="btn g" href="#call">Get a landscape design</a><a class="btn o" href="#work">See our gardens</a></div></div>
+</header>
+
+<section class="what">
+  <h2 class="d fade">Everything a Doha garden needs to thrive.</h2>
+  <p class="fade">We design it, plant it, water it properly and keep it looking right through the summer.</p>
+  <div class="svc">
+    <figure class="fade"><img data-src="IMG/4.jpg" alt="Mature palms ready for planting" loading="lazy"><figcaption><b>Palms and trees</b><span>Mature, healthy stock</span></figcaption></figure>
+    <figure class="fade"><img data-src="IMG/5.jpg" alt="Fresh lawn with planted borders" loading="lazy"><figcaption><b>Lawns</b><span>Green, even in summer</span></figcaption></figure>
+    <figure class="fade"><img data-src="IMG/9.jpg" alt="Bougainvillea in bloom" loading="lazy"><figcaption><b>Planting</b><span>Colour that suits the climate</span></figcaption></figure>
+    <figure class="fade"><img data-src="IMG/8.jpg" alt="Landscaped road median" loading="lazy"><figcaption><b>Irrigation</b><span>Every plant gets what it needs</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="time">
+  <div><h2 class="d fade">Detailed, on time, and still looking after it.</h2></div>
+  <div><blockquote class="fade">“We are so pleased with the quality of work and the great understanding of what needed to be done in detail and on time. The maintenance services are ongoing. Definitely a top notch company.”<cite>Google review, 5 stars</cite></blockquote>
+  <p class="q2 fade">“They are on time, and they have good quality of different nice trees and plants. Helpful, responsive and professional.”</p></div>
+</section>
+
+<section class="work" id="work">
+  <div class="hd"><h2 class="d fade">Gardens across Doha</h2><div class="sc fade">4.6<small>from 28 Google reviews</small></div></div>
+  <div class="wg"><img class="fade" data-src="IMG/5.jpg" alt="Villa lawn with palms" loading="lazy"><img class="fade" data-src="IMG/3.jpg" alt="Potted flowering tree" loading="lazy"><img class="fade" data-src="IMG/6.jpg" alt="Colourful flower bed" loading="lazy"></div>
+</section>
+
+<section class="end" id="call">
+  <h2 class="d fade">Let's turn your sand into shade.</h2>
+  <p class="fade">Visit us on Salwa Road or book a free site visit for a landscape design and quote.</p>
+  <div class="row fade"><a class="btn p" href="tel:+97444889950">Call +974 4488 9950</a><a class="btn o" href="mailto:info@goldennails.qa">Email us</a></div>
+</section>
+<footer>Golden Nails Landscape &amp; Irrigation, Al Ayn Center, Salwa Road, Doha</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/golden':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/golden';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+document.getElementById('gd').style.backgroundImage=`url(${IMG}/5.jpg)`;
+const hero=document.getElementById('hero'),hd=document.getElementById('hd');let x=.12,user=false,drag=false;
+function set(v){x=Math.max(.02,Math.min(.98,v));hero.style.setProperty('--x',(x*100)+'%');hd.setAttribute('aria-valuenow',Math.round(x*100))}
+const pos=e=>{const r=hero.getBoundingClientRect();return (e.clientX-r.left)/r.width};
+hd.addEventListener('pointerdown',e=>{drag=true;user=true;hd.setPointerCapture(e.pointerId)});
+hero.addEventListener('pointermove',e=>{if(drag)set(pos(e))});addEventListener('pointerup',()=>drag=false);
+hd.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){user=true;set(x-.05)}if(e.key==='ArrowRight'){user=true;set(x+.05)}});
+set(.12);const T0=performance.now();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)(function f(){if(user)return;const t=(performance.now()-T0)/1000;set(t<.8?.12:Math.min(.88,.12+(t-.8)*.28));if(t<4)requestAnimationFrame(f)})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script></body></html>
