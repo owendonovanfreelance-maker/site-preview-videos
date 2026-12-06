@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شركة المياه والمرح للمسابح | Water & Fun Pools — الرياض</title>
+<meta name="description" content="إنشاء وصيانة المسابح والجاكوزي والساونا وقطع الغيار في الرياض. تقييم 4.6 على Google.">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Noto+Kufi+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--pool:#0a6fd1;--tile:#e9f3fb;--lane:#ff6b2c;--ink:#0b1b2b;--muted:#5a6c7d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Kufi Arabic',sans-serif;font-weight:300;font-size:18px;line-height:1.9;background:var(--tile);color:var(--ink);overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+.l{font-family:'Lalezar',sans-serif;font-weight:400;line-height:1.1}
+.en{direction:ltr;unicode-bidi:isolate;font-size:14px;color:var(--muted)}
+:focus-visible{outline:3px solid var(--lane);outline-offset:3px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.p{background:var(--lane);color:#fff}.btn.o{border:2px solid currentColor}
+.lanes{height:14px;background:repeating-linear-gradient(90deg,var(--lane) 0 26px,#fff 26px 40px,var(--pool) 40px 66px,#fff 66px 80px)}
+
+.hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:100svh}
+.hl{padding:110px clamp(20px,5vw,64px) 60px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.top{position:absolute;top:0;right:0;left:0;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.top b{font-family:'Lalezar';font-size:26px;color:var(--pool)}
+.top a{text-decoration:none;direction:ltr;font-weight:600}
+.hl h1{font-size:clamp(54px,6.4vw,110px);color:var(--pool)}
+.hl p{margin:16px 0 4px;max-width:36ch}
+.hl .en{display:block;margin-bottom:28px}
+.steps{list-style:none;display:flex;gap:8px;margin:0 0 30px;counter-reset:s}
+.steps li{flex:1;border-top:4px solid #c9dbea;padding-top:10px;font-size:15px;color:var(--muted);transition:border-color .5s,color .5s}
+.steps li.on{border-color:var(--lane);color:var(--ink);font-weight:600}
+.hl .row{display:flex;gap:12px;flex-wrap:wrap}
+.hr{position:relative;overflow:hidden;background:var(--ink)}
+.hr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s}
+.hr img.on{opacity:1}
+.hr .tag{position:absolute;bottom:24px;right:24px;background:#fff;border-radius:12px;padding:12px 16px;font-weight:600;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+
+.big{background:var(--pool);color:#fff;padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.big h2{font-size:clamp(46px,5.4vw,90px)}
+.big blockquote{font-size:20px;line-height:1.9}
+.big cite{display:block;font-style:normal;font-size:15px;color:#bcd8f3;margin-top:12px}
+
+.svc{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px)}
+.svc h2{font-size:clamp(44px,5vw,84px);color:var(--pool)}
+.svc>p{margin:10px 0 40px;color:var(--muted);max-width:48ch}
+.sg{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px}
+.sg figure{position:relative;border-radius:16px;overflow:hidden}
+.sg figure:first-child{grid-row:span 2}
+.sg img{width:100%;height:100%;object-fit:cover}
+.sg figcaption{position:absolute;bottom:12px;right:12px;background:#fff;border-radius:999px;padding:4px 14px;font-weight:600;font-size:15px}
+
+.shop{background:#fff;padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.shop h2{font-size:clamp(44px,5vw,84px)}
+.shop p{margin-top:14px;color:var(--muted)}
+.shop .sc{display:flex;align-items:baseline;gap:14px;margin-top:30px}
+.shop .sc b{font-family:'Lalezar';font-size:84px;line-height:1;color:var(--lane)}
+.shop .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.shop .pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.shop .pics img:last-child{margin-top:40px}
+
+.end{background:var(--ink);color:#fff;padding:clamp(110px,13vw,180px) clamp(20px,6vw,90px);text-align:center}
+.end h2{font-size:clamp(50px,7vw,120px)}
+.end p{margin:16px auto 30px;max-width:40ch;color:#b8c7d6}
+.end .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--ink);color:#8ea0b2;font-size:15px;padding:0 clamp(20px,6vw,90px) 28px;text-align:center}
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.fade.in{opacity:1;transform:none}
+@media(max-width:900px){.hero,.big,.shop{grid-template-columns:1fr}.hr{min-height:55vh}.sg{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 180px}.sg figure:first-child{grid-column:span 2;grid-row:auto}}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none}}
+</style></head><body>
+<header class="hero">
+  <div class="hl">
+    <div class="top"><b>المياه والمرح</b><a href="#call">تواصل معنا</a></div>
+    <h1 class="l">من أول حفرة<br>إلى أول سباحة.</h1>
+    <p>نبني المسابح الخاصة ونصف الأولمبية، نركّب السخانات والجاكوزي والساونا، ونهتم بالصيانة بعدها.</p>
+    <span class="en">Pools, heaters, jacuzzi and sauna in Riyadh, built and maintained by one team.</span>
+    <ol class="steps" aria-label="مراحل بناء المسبح"><li class="on">التنفيذ والتبليط</li><li>التشطيب والإضاءة</li><li>التسليم والصيانة</li></ol>
+    <div class="row"><a class="btn p" href="#call">اطلب عرض سعر</a><a class="btn o" href="#work">شاهد أعمالنا</a></div>
+  </div>
+  <div class="hr"><img class="on" data-src="IMG/2.jpg" alt="مسبح فسيفساء أثناء التنفيذ"><img data-src="IMG/1.jpg" alt="مسبح داخلي مكتمل"><img data-src="IMG/0.jpg" alt="مسبح نصف أولمبي بخطوط سباحة"><span class="tag">مسبح نصف أولمبي · الرياض</span></div>
+</header>
+<div class="lanes" aria-hidden="true"></div>
+
+<section class="big">
+  <h2 class="l fade">الريّس فتحي يقود الفريق، ويده في الشغل قبل أيديهم.</h2>
+  <blockquote class="fade">«الشباب شغلهم نظيف جداً. عملوا لنا مسبح نصف أولمبي بحرفية عالية، وركّبوا السخانات، وعملوا تمديد كهرباء لمسافة كبيرة من الخط الرئيسي.»<cite>مراجعة على Google ★★★★★</cite></blockquote>
+</section>
+
+<section class="svc" id="work">
+  <h2 class="l fade">كل ما يحتاجه مسبحك</h2>
+  <p class="fade">إنشاء، ترميم، سخانات، جاكوزي، ساونا وبخار، وعقود صيانة لا تتأخر.</p>
+  <div class="sg">
+    <figure class="fade"><img data-src="IMG/0.jpg" alt="مسبح نصف أولمبي" loading="lazy"><figcaption>إنشاء المسابح</figcaption></figure>
+    <figure class="fade"><img data-src="IMG/1.jpg" alt="مسبح داخلي" loading="lazy"><figcaption>مسابح داخلية</figcaption></figure>
+    <figure class="fade"><img data-src="IMG/3.jpg" alt="ساونا خشبية" loading="lazy"><figcaption>ساونا وبخار</figcaption></figure>
+    <figure class="fade"><img data-src="IMG/2.jpg" alt="تبليط فسيفساء" loading="lazy"><figcaption>ترميم وتبليط</figcaption></figure>
+    <figure class="fade"><img data-src="IMG/6.jpg" alt="مواد كيميائية للمسابح" loading="lazy"><figcaption>صيانة دورية</figcaption></figure>
+  </div>
+</section>
+<div class="lanes" aria-hidden="true"></div>
+
+<section class="shop">
+  <div><h2 class="l fade">معرضنا في المرسلات.</h2>
+  <p class="fade">مضخات، فلاتر، كيماويات، إكسسوارات وقطع غيار لكل أنواع المسابح، مع فريق يعرف ما يحتاجه مسبحك.</p>
+  <p class="fade">«إذا طلبت صيانة ما يتأخرون، وإذا طلبت أعمال خارج التعاقد ما يقصّرون.» <span class="en">Google review</span></p>
+  <div class="sc fade"><b>4.6</b><span>تقييم على Google</span></div></div>
+  <div class="pics"><img class="fade" data-src="IMG/4.jpg" alt="واجهة المعرض" loading="lazy"><img class="fade" data-src="IMG/5.jpg" alt="داخل المعرض" loading="lazy"></div>
+</section>
+
+<section class="end" id="call">
+  <h2 class="l fade">جاهز لمسبحك؟</h2>
+  <p class="fade">زيارة لموقعك وعرض سعر واضح، أو مر علينا في المعرض على طريق أبي بكر الصديق.</p>
+  <div class="row fade"><a class="btn p" href="mailto:info@water-andfun.com">راسلنا</a><a class="btn o" href="https://water-andfun.com/">water-andfun.com</a></div>
+</section>
+<footer>شركة المياه والمرح للمسابح · طريق أبي بكر الصديق، المرسلات، الرياض</footer>
+<script>
+const IMG=/^(localhost|127\.)/.test(location.hostname)?'/img/waterfun':'https://raw.githubusercontent.com/owendonovanfreelance-maker/site-preview-videos/main/img/waterfun';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=i.dataset.src.replace('IMG',IMG));
+const H=[...document.querySelectorAll('.hr img')],S=[...document.querySelectorAll('.steps li')];let c=0;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{c=(c+1)%3;H.forEach((h,i)=>h.classList.toggle('on',i===c));S.forEach((s,i)=>s.classList.toggle('on',i===c))},3200);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script></body></html>
